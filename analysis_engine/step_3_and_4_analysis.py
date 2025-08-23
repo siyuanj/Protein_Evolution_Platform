@@ -94,7 +94,7 @@ def analyze_motif_lineage(fm, config):
     cache = {}
     if os.path.exists(fm.taxonomy_cache):
         with open(fm.taxonomy_cache, 'r') as f: cache = json.load(f)
-    print(f"已加载 {len(cache)} 条物종分类缓存。")
+    print(f"已加载 {len(cache)} 条物种分类缓存。")
     
     Entrez.email = config.ENTREZ_EMAIL # 设定Entrez邮箱
     

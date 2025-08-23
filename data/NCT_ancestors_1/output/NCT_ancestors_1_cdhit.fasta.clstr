@@ -1,0 +1,4247 @@
+>Cluster 0
+0	4351aa, >Bifiguratus_adelaid... *
+>Cluster 1
+0	3424aa, >Scortum_barcoo_1... *
+>Cluster 2
+0	2820aa, >Xyrauchen_texanus_1... *
+>Cluster 3
+0	2607aa, >Podila_verticillata... *
+>Cluster 4
+0	2456aa, >Tenebrio_molitor_2... *
+>Cluster 5
+0	2285aa, >Trichostrongylus_co... *
+>Cluster 6
+0	2258aa, >Channa_argus_3... *
+>Cluster 7
+0	2010aa, >Monosiga_brevicolli... *
+>Cluster 8
+0	1998aa, >Lucilia_cuprina_3... *
+>Cluster 9
+0	701aa, >Scophthalmus_maximu... at 100.00%
+1	1966aa, >Scophthalmus_maximu... *
+>Cluster 10
+0	701aa, >Channa_argus_1... at 100.00%
+1	1948aa, >Channa_argus_2... *
+>Cluster 11
+0	1898aa, >Menidia_menidia_1... *
+>Cluster 12
+0	1894aa, >Nibea_albiflora_1... *
+>Cluster 13
+0	1876aa, >Dissostichus_mawson... *
+>Cluster 14
+0	1866aa, >Etheostoma_spectabi... *
+>Cluster 15
+0	1841aa, >Caenorhabditis_anga... *
+>Cluster 16
+0	1776aa, >Rhizopus_delemar_1... *
+>Cluster 17
+0	1753aa, >Caenorhabditis_bovi... *
+>Cluster 18
+0	1589aa, >Ostertagia_ostertag... *
+>Cluster 19
+0	1584aa, >Glycine_max_1... *
+>Cluster 20
+0	1582aa, >Oesophagostomum_den... *
+>Cluster 21
+0	1574aa, >Lucilia_cuprina_2... *
+1	423aa, >Lucilia_sericata_2... at 98.82%
+>Cluster 22
+0	1523aa, >Trebouxia_sp._C0005... *
+>Cluster 23
+0	1503aa, >Anopheles_sinensis_... *
+>Cluster 24
+0	1493aa, >Portunus_tritubercu... *
+>Cluster 25
+0	1479aa, >Rhizopus_arrhizus_1... *
+>Cluster 26
+0	1475aa, >Parasitella_parasit... *
+>Cluster 27
+0	1462aa, >Anaeromyces_robustu... *
+>Cluster 28
+0	1452aa, >Phlyctochytrium_pla... *
+>Cluster 29
+0	708aa, >Necator_americanus_... at 98.87%
+1	1443aa, >Necator_americanus_... *
+>Cluster 30
+0	1442aa, >Caranx_melampygus_1... *
+>Cluster 31
+0	1413aa, >Cylicocyclus_nassat... *
+>Cluster 32
+0	1401aa, >Sarcophaga_bullata_... *
+>Cluster 33
+0	948aa, >Didymodactylos_carn... at 99.37%
+1	1362aa, >Didymodactylos_carn... *
+>Cluster 34
+0	1358aa, >Cunninghamella_echi... *
+>Cluster 35
+0	1351aa, >Ancylostoma_duodena... *
+>Cluster 36
+0	1347aa, >Hyalomma_asiaticum_... *
+>Cluster 37
+0	1336aa, >Solanum_tuberosum_1... *
+>Cluster 38
+0	1300aa, >Salix_brachista_1... *
+>Cluster 39
+0	1281aa, >Mortierella_clausse... *
+>Cluster 40
+0	1274aa, >Benjaminiella_poitr... *
+>Cluster 41
+0	1274aa, >Populus_alba_x_Popu... *
+>Cluster 42
+0	1267aa, >Phycomyces_nitens_1... *
+>Cluster 43
+0	1267aa, >Hesseltinella_vesic... *
+>Cluster 44
+0	1252aa, >Blyttiomyces_sp._JE... *
+>Cluster 45
+0	1252aa, >Rhododendron_simsii... *
+>Cluster 46
+0	1252aa, >Pilobolus_umbonatus... *
+>Cluster 47
+0	1249aa, >Parasitella_parasit... *
+>Cluster 48
+0	1249aa, >Mucor_mucedo_1... *
+>Cluster 49
+0	1240aa, >Pilaira_anomala_1... *
+>Cluster 50
+0	1234aa, >Absidia_repens_1... *
+>Cluster 51
+0	1224aa, >Dinochytrium_kinner... *
+>Cluster 52
+0	1224aa, >Thamnidium_elegans_... *
+>Cluster 53
+0	1211aa, >Phycomyces_blakesle... *
+>Cluster 54
+0	1206aa, >Rhizopus_delemar_RA... *
+>Cluster 55
+0	1197aa, >Ancylostoma_caninum... *
+>Cluster 56
+0	1196aa, >Rhizopus_microsporu... *
+>Cluster 57
+0	1192aa, >Lucilia_cuprina_1... *
+>Cluster 58
+0	1184aa, >Rhizopus_microsporu... *
+>Cluster 59
+0	1166aa, >Haplosporangium_gra... *
+>Cluster 60
+0	1152aa, >Meloidogyne_enterol... *
+>Cluster 61
+0	1146aa, >Phytophthora_kernov... *
+>Cluster 62
+0	1135aa, >Caenorhabditis_anga... *
+>Cluster 63
+0	1115aa, >Serinus_canaria_1... *
+>Cluster 64
+0	1113aa, >Calluna_vulgaris_2... *
+>Cluster 65
+0	1110aa, >Daphnia_carinata_1... *
+>Cluster 66
+0	1110aa, >Populus_alba_1... *
+>Cluster 67
+0	1109aa, >Daphnia_pulex_2... *
+>Cluster 68
+0	1092aa, >Adineta_vaga_2... *
+>Cluster 69
+0	1085aa, >Apostasia_shenzheni... *
+>Cluster 70
+0	1085aa, >Podila_clonocystis_... *
+>Cluster 71
+0	1075aa, >Populus_alba_x_Popu... *
+>Cluster 72
+0	1065aa, >Adineta_ricciae_3... *
+>Cluster 73
+0	692aa, >Rotaria_sordida_1... at 98.99%
+1	1058aa, >Rotaria_sordida_2... *
+2	737aa, >Rotaria_sordida_5... at 99.32%
+>Cluster 74
+0	1056aa, >Pinctada_imbricata_... *
+>Cluster 75
+0	1056aa, >Rotaria_sp._Silwood... *
+1	579aa, >Rotaria_sp._Silwood... at 99.83%
+>Cluster 76
+0	1045aa, >Rhododendron_molle_... *
+>Cluster 77
+0	1012aa, >Funneliformis_geosp... *
+>Cluster 78
+0	1011aa, >Eubosmina_coregoni_... *
+>Cluster 79
+0	991aa, >Nematostella_vecten... *
+>Cluster 80
+0	989aa, >Candidatus_Acidifer... *
+>Cluster 81
+0	987aa, >Caenorhabditis_auri... *
+>Cluster 82
+0	984aa, >Candidatus_Dormiiba... *
+>Cluster 83
+0	977aa, >Callosobruchus_macu... *
+>Cluster 84
+0	976aa, >Candidatus_Eiseniib... *
+>Cluster 85
+0	956aa, >Phytophthora_kernov... *
+>Cluster 86
+0	951aa, >Adineta_steineri_2... *
+>Cluster 87
+0	943aa, >Mnemiopsis_leidyi_1... *
+>Cluster 88
+0	925aa, >Darwinula_stevenson... *
+>Cluster 89
+0	920aa, >Trebouxia_sp._C0006... *
+>Cluster 90
+0	918aa, >Dendroctonus_ponder... *
+>Cluster 91
+0	910aa, >Pithys_albifrons_al... *
+>Cluster 92
+0	909aa, >Parthenolecanium_co... *
+>Cluster 93
+0	906aa, >Anabarilius_grahami... *
+>Cluster 94
+0	901aa, >Meloidogyne_enterol... *
+>Cluster 95
+0	900aa, >Terrisporobacter_pe... *
+>Cluster 96
+0	898aa, >Tyrophagus_putresce... *
+>Cluster 97
+0	892aa, >Zingiber_officinale... *
+>Cluster 98
+0	866aa, >Globisporangium_spl... *
+>Cluster 99
+0	866aa, >Candidatus_Acidifer... *
+>Cluster 100
+0	857aa, >Callosobruchus_macu... *
+>Cluster 101
+0	856aa, >Rhododendron_griers... *
+>Cluster 102
+0	854aa, >Salix_viminalis_1... *
+>Cluster 103
+0	848aa, >Citrus_sinensis_2... *
+>Cluster 104
+0	841aa, >Ilyodon_furcidens_2... *
+>Cluster 105
+0	835aa, >Macrotis_lagotis_1... *
+>Cluster 106
+0	834aa, >Marchantia_polymorp... *
+>Cluster 107
+0	833aa, >Cervus_hanglu_yarka... *
+>Cluster 108
+0	830aa, >Glycine_soja_2... *
+>Cluster 109
+0	828aa, >Fucus_serratus_1... *
+>Cluster 110
+0	822aa, >Necator_americanus_... *
+>Cluster 111
+0	814aa, >Pimephales_promelas... *
+>Cluster 112
+0	811aa, >Haliotis_rubra_1... *
+>Cluster 113
+0	811aa, >Symsagittifera_rosc... *
+>Cluster 114
+0	810aa, >Bugula_neritina_1... *
+>Cluster 115
+0	321aa, >Rotaria_sordida_6... at 100.00%
+1	808aa, >Rotaria_sordida_7... *
+>Cluster 116
+0	807aa, >Labeo_rohita_2... *
+>Cluster 117
+0	806aa, >Cordylochernes_scor... *
+>Cluster 118
+0	804aa, >Clarias_magur_1... *
+>Cluster 119
+0	803aa, >Geospiza_fortis_1... *
+>Cluster 120
+0	800aa, >Choristoneura_fumif... *
+>Cluster 121
+0	800aa, >Porterinema_fluviat... *
+>Cluster 122
+0	795aa, >Asbolus_verrucosus_... *
+>Cluster 123
+0	794aa, >Batillaria_attramen... *
+>Cluster 124
+0	794aa, >Phtheirospermum_jap... *
+>Cluster 125
+0	789aa, >Trebouxia_sp._C0004... *
+>Cluster 126
+0	788aa, >Steinernema_hermaph... *
+>Cluster 127
+0	786aa, >Cervus_elaphus_hipp... *
+>Cluster 128
+0	785aa, >Ampulex_compressa_1... *
+>Cluster 129
+0	782aa, >Nannochloropsis_sal... *
+>Cluster 130
+0	626aa, >Candidatus_Aminicen... at 100.00%
+1	782aa, >Candidatus_Aminicen... *
+>Cluster 131
+0	781aa, >Tyrophagus_putresce... *
+>Cluster 132
+0	779aa, >Cordylochernes_scor... *
+>Cluster 133
+0	779aa, >Populus_tomentosa_1... *
+>Cluster 134
+0	777aa, >Neocallimastix_lana... *
+>Cluster 135
+0	775aa, >Allacma_fusca_1... *
+>Cluster 136
+0	773aa, >Helobdella_robusta_... *
+>Cluster 137
+0	772aa, >Schizocladia_ischie... *
+>Cluster 138
+0	769aa, >Hemibagrus_guttatus... *
+>Cluster 139
+0	769aa, >Blomia_tropicalis_2... *
+>Cluster 140
+0	765aa, >Paraglomus_brasilia... *
+>Cluster 141
+0	764aa, >Smutsia_gigantea_1... *
+>Cluster 142
+0	762aa, >Macaca_nemestrina_1... *
+1	668aa, >Macaca_nemestrina_2... at 100.00%
+>Cluster 143
+0	762aa, >Acropora_cervicorni... *
+>Cluster 144
+0	762aa, >Ancylostoma_ceylani... *
+>Cluster 145
+0	761aa, >Piromyces_finnis_2... *
+>Cluster 146
+0	760aa, >Phthorimaea_opercul... *
+>Cluster 147
+0	759aa, >Drosophila_pseudoob... *
+>Cluster 148
+0	758aa, >Danionella_cerebrum... *
+>Cluster 149
+0	757aa, >Clavelina_lepadifor... *
+>Cluster 150
+0	757aa, >Pristionchus_pacifi... *
+>Cluster 151
+0	757aa, >Magnolia_sinica_1... *
+>Cluster 152
+0	429aa, >Cinclus_mexicanus_1... at 98.37%
+1	756aa, >Cinclus_cinclus_1... *
+>Cluster 153
+0	754aa, >Dermatophagoides_fa... *
+>Cluster 154
+0	753aa, >Coptotermes_formosa... *
+>Cluster 155
+0	753aa, >Acanthocheilonema_v... *
+>Cluster 156
+0	753aa, >Lactuca_virosa_1... *
+>Cluster 157
+0	750aa, >Dermochelys_coriace... *
+>Cluster 158
+0	749aa, >Carabus_blaptoides_... *
+>Cluster 159
+0	747aa, >Chloris_chloris_chl... *
+>Cluster 160
+0	747aa, >Dermatophagoides_pt... *
+>Cluster 161
+0	746aa, >Amphibalanus_amphit... *
+>Cluster 162
+0	746aa, >Brassica_napus_1... *
+>Cluster 163
+0	745aa, >Cyanistes_caeruleus... *
+>Cluster 164
+0	744aa, >Geodia_barretti_1... *
+>Cluster 165
+0	744aa, >Sarcoptes_scabiei_1... *
+1	543aa, >Sarcoptes_scabiei_2... at 100.00%
+>Cluster 166
+0	744aa, >Haemonchus_contortu... *
+>Cluster 167
+0	744aa, >Heribaudiella_fluvi... *
+>Cluster 168
+0	740aa, >Blomia_tropicalis_3... *
+>Cluster 169
+0	740aa, >Theobroma_cacao_1... *
+1	660aa, >Theobroma_cacao_2... at 99.85%
+2	579aa, >Theobroma_cacao_3... at 98.27%
+>Cluster 170
+0	739aa, >Apostichopus_japoni... *
+>Cluster 171
+0	739aa, >Phlyctochytrium_arc... *
+>Cluster 172
+0	739aa, >Candidatus_Eremioba... *
+>Cluster 173
+0	738aa, >Bulinus_truncatus_1... *
+>Cluster 174
+0	738aa, >Ctenocephalides_fel... *
+>Cluster 175
+0	738aa, >Adineta_steineri_4... *
+>Cluster 176
+0	738aa, >Pristionchus_entomo... *
+>Cluster 177
+0	737aa, >Gracilinanus_agilis... *
+1	613aa, >Monodelphis_domesti... at 98.53%
+>Cluster 178
+0	737aa, >Sebastes_umbrosus_1... *
+>Cluster 179
+0	736aa, >Poecile_atricapillu... *
+>Cluster 180
+0	736aa, >Paralvinella_palmif... *
+>Cluster 181
+0	736aa, >Eumeta_japonica_1... *
+>Cluster 182
+0	735aa, >Acanthosepion_phara... *
+>Cluster 183
+0	735aa, >Tigriopus_californi... *
+>Cluster 184
+0	735aa, >Spizellomyces_punct... *
+>Cluster 185
+0	735aa, >Angiostrongylus_can... *
+>Cluster 186
+0	734aa, >Euleptes_europaea_1... *
+>Cluster 187
+0	734aa, >Chilo_suppressalis_... *
+>Cluster 188
+0	733aa, >Tubulanus_polymorph... *
+>Cluster 189
+0	733aa, >Diatraea_saccharali... *
+>Cluster 190
+0	733aa, >Pristionchus_fissid... *
+>Cluster 191
+0	732aa, >Physocladia_obscura... *
+>Cluster 192
+0	731aa, >Zonotrichia_albicol... *
+>Cluster 193
+0	731aa, >Biomphalaria_glabra... *
+>Cluster 194
+0	731aa, >Elysia_crispata_1... *
+>Cluster 195
+0	731aa, >Entophlyctis_luteol... *
+>Cluster 196
+0	730aa, >Lynx_pardinus_1... *
+>Cluster 197
+0	730aa, >Pyrgilauda_ruficoll... *
+>Cluster 198
+0	730aa, >Xyrichtys_novacula_... *
+>Cluster 199
+0	730aa, >Aplysia_californica... *
+>Cluster 200
+0	730aa, >Bradybaena_similari... *
+>Cluster 201
+0	730aa, >Hydractinia_symbiol... *
+>Cluster 202
+0	730aa, >Temnothorax_longisp... *
+>Cluster 203
+0	730aa, >Coptis_chinensis_1... *
+>Cluster 204
+0	730aa, >Irineochytrium_annu... *
+>Cluster 205
+0	729aa, >Plakobranchus_ocell... *
+>Cluster 206
+0	729aa, >Lymnaea_stagnalis_1... *
+>Cluster 207
+0	729aa, >Leptotrombidium_del... *
+>Cluster 208
+0	729aa, >Euroglyphus_maynei_... *
+>Cluster 209
+0	729aa, >Toxocara_canis_1... *
+>Cluster 210
+0	728aa, >Brevipalpus_obovatu... *
+>Cluster 211
+0	728aa, >Ostrinia_furnacalis... *
+>Cluster 212
+0	728aa, >Brachionus_plicatil... *
+>Cluster 213
+0	728aa, >Macrostomum_lignano... *
+>Cluster 214
+0	727aa, >Cyprinus_carpio_2... *
+>Cluster 215
+0	727aa, >Cercopithifilaria_j... *
+>Cluster 216
+0	727aa, >Ancylostoma_duodena... *
+>Cluster 217
+0	727aa, >Lagenidium_giganteu... *
+>Cluster 218
+0	727aa, >Phytophthora_pseudo... *
+>Cluster 219
+0	726aa, >Aphelocoma_coerules... *
+>Cluster 220
+0	726aa, >Musca_domestica_1... *
+>Cluster 221
+0	726aa, >Stomoxys_calcitrans... *
+>Cluster 222
+0	726aa, >Phytophthora_megaka... *
+>Cluster 223
+0	725aa, >Eublepharis_macular... *
+>Cluster 224
+0	725aa, >Chamaea_fasciata_1... *
+>Cluster 225
+0	725aa, >Channa_striata_1... *
+>Cluster 226
+0	725aa, >Gordionus_sp._m_RMF... *
+1	627aa, >Gordionus_sp._m_RMF... at 100.00%
+>Cluster 227
+0	725aa, >Diploscapter_pachys... *
+>Cluster 228
+0	724aa, >Camarhynchus_parvul... *
+>Cluster 229
+0	724aa, >Amphiura_filiformis... *
+>Cluster 230
+0	724aa, >Anopheles_darlingi_... *
+>Cluster 231
+0	724aa, >Pararge_aegeria_1... *
+>Cluster 232
+0	724aa, >Hyposmocoma_kahaman... *
+>Cluster 233
+0	724aa, >Bombyx_mori_1... *
+>Cluster 234
+0	724aa, >Achroia_grisella_1... *
+>Cluster 235
+0	724aa, >Haematobia_irritans... *
+>Cluster 236
+0	724aa, >Papilio_machaon_1... *
+>Cluster 237
+0	723aa, >Sinanodonta_woodian... *
+>Cluster 238
+0	723aa, >Physella_acuta_1... *
+>Cluster 239
+0	723aa, >Arctia_plantaginis_... *
+>Cluster 240
+0	723aa, >Galleria_mellonella... *
+>Cluster 241
+0	723aa, >Manduca_sexta_1... *
+>Cluster 242
+0	723aa, >Plutella_xylostella... *
+>Cluster 243
+0	723aa, >Caenorhabditis_bren... *
+>Cluster 244
+0	722aa, >Clarias_gariepinus_... *
+>Cluster 245
+0	722aa, >Prochilodus_magdale... *
+>Cluster 246
+0	722aa, >Amyelois_transitell... *
+>Cluster 247
+0	722aa, >Vanessa_cardui_1... *
+>Cluster 248
+0	722aa, >Zerene_cesonia_1... *
+>Cluster 249
+0	722aa, >Plodia_interpunctel... *
+>Cluster 250
+0	722aa, >Loxostege_stictical... *
+>Cluster 251
+0	722aa, >Mesorhabditis_belar... *
+>Cluster 252
+0	722aa, >Mesorhabditis_spicu... *
+>Cluster 253
+0	722aa, >Caenorhabditis_rema... *
+>Cluster 254
+0	722aa, >Phytophthora_boehme... *
+>Cluster 255
+0	721aa, >Sphaerodactylus_tow... *
+>Cluster 256
+0	721aa, >Motacilla_alba_alba... *
+>Cluster 257
+0	721aa, >Neoarius_graeffei_1... *
+>Cluster 258
+0	721aa, >Taeniopygia_guttata... *
+>Cluster 259
+0	721aa, >Anopheles_coustani_... *
+>Cluster 260
+0	721aa, >Trichoplusia_ni_1... *
+>Cluster 261
+0	721aa, >Bicyclus_anynana_1... *
+>Cluster 262
+0	721aa, >Melitaea_cinxia_1... *
+>Cluster 263
+0	721aa, >Pectinophora_gossyp... *
+>Cluster 264
+0	721aa, >Caenorhabditis_eleg... *
+>Cluster 265
+0	721aa, >Caenorhabditis_brig... *
+>Cluster 266
+0	721aa, >Phytophthora_rubi_1... *
+>Cluster 267
+0	721aa, >Aphanomyces_invadan... *
+1	576aa, >Aphanomyces_invadan... at 99.31%
+>Cluster 268
+0	720aa, >Hemicordylus_capens... *
+>Cluster 269
+0	720aa, >Pungitius_pungitius... *
+>Cluster 270
+0	720aa, >Haliotis_rufescens_... *
+>Cluster 271
+0	720aa, >Haliotis_asinina_1... *
+>Cluster 272
+0	720aa, >Bradybaena_similari... *
+>Cluster 273
+0	720aa, >Panonychus_citri_1... *
+>Cluster 274
+0	720aa, >Schistocerca_gregar... *
+>Cluster 275
+0	720aa, >Mythimna_separata_1... *
+>Cluster 276
+0	720aa, >Mythimna_loreyi_1... *
+>Cluster 277
+0	720aa, >Gordionus_sp._m_RMF... *
+1	637aa, >Gordionus_sp._m_RMF... at 100.00%
+2	450aa, >Gordionus_sp._m_RMF... at 100.00%
+>Cluster 278
+0	720aa, >Lucilia_sericata_1... *
+>Cluster 279
+0	720aa, >Choristoneura_fumif... *
+>Cluster 280
+0	720aa, >Onchocerca_flexuosa... *
+>Cluster 281
+0	720aa, >Caenorhabditis_sp._... *
+>Cluster 282
+0	719aa, >Albula_goreensis_1... *
+>Cluster 283
+0	719aa, >Betta_splendens_1... *
+>Cluster 284
+0	719aa, >Tuta_absoluta_1... *
+>Cluster 285
+0	719aa, >Leguminivora_glycin... *
+>Cluster 286
+0	719aa, >Anopheles_funestus_... *
+>Cluster 287
+0	719aa, >Scirpophaga_incertu... *
+>Cluster 288
+0	719aa, >Papilio_xuthus_1... *
+>Cluster 289
+0	719aa, >Bauhinia_variegata_... *
+>Cluster 290
+0	718aa, >Alligator_mississip... *
+>Cluster 291
+0	718aa, >Mugil_cephalus_1... *
+>Cluster 292
+0	718aa, >Pseudopodoces_humil... *
+>Cluster 293
+0	718aa, >Lineus_longissimus_... *
+>Cluster 294
+0	718aa, >Battus_philenor_1... *
+1	602aa, >Battus_philenor_2... at 99.83%
+>Cluster 295
+0	718aa, >Helicoverpa_armiger... *
+>Cluster 296
+0	718aa, >Sabethes_cyaneus_1... *
+>Cluster 297
+0	718aa, >Brenthis_ino_1... *
+>Cluster 298
+0	718aa, >Halicephalobus_sp._... *
+>Cluster 299
+0	718aa, >Nippostrongylus_bra... *
+>Cluster 300
+0	717aa, >Bos_taurus_1... *
+>Cluster 301
+0	717aa, >Gallus_gallus_1... *
+>Cluster 302
+0	717aa, >Catharus_ustulatus_... *
+>Cluster 303
+0	717aa, >Vidua_chalybeata_1... *
+>Cluster 304
+0	717aa, >Maylandia_zebra_1... *
+>Cluster 305
+0	717aa, >Patella_vulgata_1... *
+>Cluster 306
+0	717aa, >Dreissena_polymorph... *
+>Cluster 307
+0	717aa, >Rhopilema_esculentu... *
+>Cluster 308
+0	717aa, >Adineta_steineri_3... *
+>Cluster 309
+0	717aa, >Dracunculus_medinen... *
+>Cluster 310
+0	717aa, >Paulownia_fortunei_... *
+>Cluster 311
+0	716aa, >Emydura_macquarii_m... *
+>Cluster 312
+0	716aa, >Elgaria_multicarina... *
+>Cluster 313
+0	716aa, >Archocentrus_centra... *
+>Cluster 314
+0	716aa, >Dicentrarchus_labra... *
+>Cluster 315
+0	716aa, >Parambassis_ranga_1... *
+>Cluster 316
+0	716aa, >Cyprinus_carpio_1... *
+>Cluster 317
+0	716aa, >Liolophura_sinensis... *
+>Cluster 318
+0	716aa, >Ruditapes_philippin... *
+>Cluster 319
+0	716aa, >Magallana_angulata_... *
+>Cluster 320
+0	716aa, >Apostichopus_japoni... *
+>Cluster 321
+0	716aa, >Tetranychus_urticae... *
+>Cluster 322
+0	716aa, >Leptidea_sinapis_1... *
+>Cluster 323
+0	716aa, >Eurosta_solidaginis... *
+>Cluster 324
+0	716aa, >Aricia_agestis_1... *
+>Cluster 325
+0	715aa, >Sceloporus_undulatu... *
+>Cluster 326
+0	715aa, >Branchiostoma_belch... *
+>Cluster 327
+0	715aa, >Branchiostoma_lance... *
+>Cluster 328
+0	715aa, >Acropora_millepora_... *
+>Cluster 329
+0	715aa, >Oppia_nitens_1... *
+>Cluster 330
+0	715aa, >Halotydeus_destruct... *
+>Cluster 331
+0	715aa, >Cryptotermes_secund... *
+1	373aa, >Cryptotermes_secund... at 98.66%
+>Cluster 332
+0	715aa, >Anastrepha_obliqua_... *
+>Cluster 333
+0	715aa, >Spodoptera_exigua_1... *
+>Cluster 334
+0	715aa, >Drosophila_setifemu... *
+>Cluster 335
+0	715aa, >Glycine_soja_3... *
+>Cluster 336
+0	714aa, >Dipodomys_ordii_1... *
+>Cluster 337
+0	714aa, >Manacus_candei_1... *
+1	187aa, >Manacus_vitellinus_... at 99.47%
+>Cluster 338
+0	714aa, >Rhineura_floridana_... *
+>Cluster 339
+0	714aa, >Ascaphus_truei_1... *
+1	605aa, >Ascaphus_truei_2... at 100.00%
+>Cluster 340
+0	714aa, >Pleurodeles_waltl_1... *
+>Cluster 341
+0	714aa, >Protobothrops_mucro... *
+>Cluster 342
+0	714aa, >Hyperolius_riggenba... *
+>Cluster 343
+0	714aa, >Diadema_antillarum_... *
+1	118aa, >Diadema_antillarum_... at 100.00%
+>Cluster 344
+0	714aa, >Frankliniella_occid... *
+>Cluster 345
+0	714aa, >Rhagoletis_pomonell... *
+>Cluster 346
+0	714aa, >Leptosia_nina_1... *
+>Cluster 347
+0	714aa, >Trichuris_trichiura... *
+>Cluster 348
+0	714aa, >Euphydryas_editha_1... *
+>Cluster 349
+0	714aa, >Riccia_fluitans_1... *
+>Cluster 350
+0	713aa, >Littorina_saxatilis... *
+>Cluster 351
+0	713aa, >Mya_arenaria_1... *
+>Cluster 352
+0	713aa, >Hypsibius_exemplari... *
+>Cluster 353
+0	713aa, >Strongylocentrotus_... *
+>Cluster 354
+0	713aa, >Drosophila_busckii_... *
+>Cluster 355
+0	713aa, >Dendrolimus_kikuchi... *
+>Cluster 356
+0	713aa, >Dissophora_globulif... *
+>Cluster 357
+0	713aa, >Calicophoron_daubne... *
+>Cluster 358
+0	713aa, >Platanthera_zijinen... *
+>Cluster 359
+0	713aa, >Arachis_hypogaea_1... *
+1	479aa, >Arachis_hypogaea_2... at 99.37%
+2	599aa, >Arachis_hypogaea_3... at 98.16%
+>Cluster 360
+0	712aa, >Spea_bombifrons_1... *
+>Cluster 361
+0	712aa, >Pantherophis_guttat... *
+>Cluster 362
+0	712aa, >Protopterus_annecte... *
+>Cluster 363
+0	712aa, >Xenopus_laevis_1... *
+>Cluster 364
+0	712aa, >Xenopus_laevis_2... *
+>Cluster 365
+0	712aa, >Xenopus_tropicalis_... *
+>Cluster 366
+0	712aa, >Onychostoma_macrole... *
+>Cluster 367
+0	712aa, >Carassius_auratus_1... *
+>Cluster 368
+0	712aa, >Pomacea_canaliculat... *
+>Cluster 369
+0	712aa, >Scylla_paramamosain... *
+>Cluster 370
+0	712aa, >Lamellibrachia_sats... *
+>Cluster 371
+0	712aa, >Epargyreus_clarus_1... *
+>Cluster 372
+0	711aa, >Zootoca_vivipara_1... *
+>Cluster 373
+0	711aa, >Nanorana_parkeri_1... *
+>Cluster 374
+0	711aa, >Myxocyprinus_asiati... *
+>Cluster 375
+0	711aa, >Carassius_auratus_2... *
+1	611aa, >Carassius_auratus_3... at 100.00%
+>Cluster 376
+0	711aa, >Pseudorasbora_parva... *
+>Cluster 377
+0	711aa, >Solemya_velum_1... *
+>Cluster 378
+0	711aa, >Octopus_sinensis_1... *
+>Cluster 379
+0	711aa, >Penaeus_japonicus_1... *
+>Cluster 380
+0	711aa, >Dysidea_avara_1... *
+>Cluster 381
+0	711aa, >Megalurothrips_usit... *
+>Cluster 382
+0	711aa, >Malaya_genurostris_... *
+>Cluster 383
+0	711aa, >Uranotaenia_lowii_1... *
+>Cluster 384
+0	711aa, >Parus_major_1... *
+>Cluster 385
+0	711aa, >Paragonimus_heterot... *
+>Cluster 386
+0	711aa, >Mortierella_sp._GBA... *
+>Cluster 387
+0	711aa, >Setaria_viridis_1... *
+>Cluster 388
+0	711aa, >Ancylostoma_duodena... *
+>Cluster 389
+0	710aa, >Suncus_etruscus_1... *
+>Cluster 390
+0	710aa, >Candoia_aspera_1... *
+>Cluster 391
+0	710aa, >Python_bivittatus_1... *
+>Cluster 392
+0	710aa, >Lepisosteus_oculatu... *
+>Cluster 393
+0	710aa, >Bombina_bombina_1... *
+>Cluster 394
+0	710aa, >Rhinoderma_darwinii... *
+>Cluster 395
+0	710aa, >Eleutherodactylus_c... *
+>Cluster 396
+0	710aa, >Acipenser_ruthenus_... *
+>Cluster 397
+0	710aa, >Triplophysa_rosa_1... *
+>Cluster 398
+0	710aa, >Tachysurus_vachelli... *
+>Cluster 399
+0	710aa, >Eriocheir_sinensis_... *
+>Cluster 400
+0	710aa, >Ceratitis_capitata_... *
+>Cluster 401
+0	710aa, >Bactrocera_neohumer... *
+>Cluster 402
+0	710aa, >Drosophila_montana_... *
+>Cluster 403
+0	710aa, >Parelaphostrongylus... *
+>Cluster 404
+0	710aa, >Schistosoma_japonic... *
+>Cluster 405
+0	710aa, >Haemonchus_contortu... *
+>Cluster 406
+0	710aa, >Benniella_sp._1... *
+>Cluster 407
+0	710aa, >Trichobilharzia_reg... *
+>Cluster 408
+0	710aa, >Macleaya_cordata_1... *
+>Cluster 409
+0	710aa, >Zopfochytrium_polys... *
+>Cluster 410
+0	710aa, >Candidatus_Chryseop... *
+>Cluster 411
+0	709aa, >Homo_sapiens_1... *
+1	689aa, >Homo_sapiens_2... at 98.98%
+2	451aa, >Homo_sapiens_5... at 99.78%
+3	395aa, >Homo_sapiens_6... at 99.49%
+>Cluster 412
+0	709aa, >Loxodonta_africana_... *
+>Cluster 413
+0	709aa, >Canis_lupus_familia... *
+1	250aa, >Canis_lupus_familia... at 99.20%
+>Cluster 414
+0	709aa, >Miniopterus_natalen... *
+>Cluster 415
+0	709aa, >Camelus_ferus_1... *
+>Cluster 416
+0	709aa, >Erinaceus_europaeus... *
+1	602aa, >Erinaceus_europaeus... at 100.00%
+>Cluster 417
+0	709aa, >Pseudophryne_corrob... *
+>Cluster 418
+0	709aa, >Anolis_sagrei_1... *
+>Cluster 419
+0	709aa, >Passer_montanus_1... *
+>Cluster 420
+0	709aa, >Salvelinus_namaycus... *
+>Cluster 421
+0	709aa, >Chanodichthys_eryth... *
+>Cluster 422
+0	709aa, >Cirrhinus_molitorel... *
+>Cluster 423
+0	709aa, >Misgurnus_anguillic... *
+>Cluster 424
+0	709aa, >Owenia_fusiformis_1... *
+>Cluster 425
+0	709aa, >Orbicella_faveolata... *
+>Cluster 426
+0	709aa, >Aedes_albopictus_1... *
+>Cluster 427
+0	709aa, >Pollicipes_pollicip... *
+>Cluster 428
+0	709aa, >Nippostrongylus_bra... *
+>Cluster 429
+0	709aa, >Bienertia_sinuspers... *
+>Cluster 430
+0	709aa, >Aphanomyces_stellat... *
+>Cluster 431
+0	708aa, >Talpa_occidentalis_... *
+>Cluster 432
+0	708aa, >Nannospalax_galili_... *
+>Cluster 433
+0	708aa, >Mus_musculus_1... *
+1	550aa, >Mus_musculus_2... at 99.82%
+2	495aa, >Mus_musculus_3... at 100.00%
+3	245aa, >Mus_musculus_4... at 100.00%
+4	62aa, >Rattus_norvegicus_2... at 98.39%
+>Cluster 434
+0	708aa, >Sorex_araneus_1... *
+>Cluster 435
+0	708aa, >Dendropsophus_ebrac... *
+>Cluster 436
+0	708aa, >Leptodactylus_fuscu... *
+>Cluster 437
+0	708aa, >Mercenaria_mercenar... *
+>Cluster 438
+0	708aa, >Porites_lobata_1... *
+>Cluster 439
+0	708aa, >Coccinella_septempu... *
+>Cluster 440
+0	708aa, >Hyalella_azteca_1... *
+>Cluster 441
+0	708aa, >Drosophila_willisto... *
+>Cluster 442
+0	708aa, >Drosophila_albomica... *
+>Cluster 443
+0	708aa, >Culex_quinquefascia... *
+>Cluster 444
+0	708aa, >Strongyloides_ratti... *
+>Cluster 445
+0	708aa, >Balamuthia_mandrill... *
+>Cluster 446
+0	708aa, >Vigna_mungo_1... *
+>Cluster 447
+0	707aa, >Carettochelys_inscu... *
+>Cluster 448
+0	707aa, >Ranitomeya_imitator... *
+>Cluster 449
+0	707aa, >Anomaloglossus_baeo... *
+>Cluster 450
+0	707aa, >Silurus_meridionali... *
+>Cluster 451
+0	707aa, >Danio_rerio_1... *
+>Cluster 452
+0	707aa, >Pecten_maximus_1... *
+>Cluster 453
+0	707aa, >Mytilus_coruscus_1... *
+>Cluster 454
+0	707aa, >Chrysoperla_carnea_... *
+>Cluster 455
+0	707aa, >Stegodyphus_dumicol... *
+1	557aa, >Stegodyphus_dumicol... at 100.00%
+>Cluster 456
+0	707aa, >Ciona_intestinalis_... *
+>Cluster 457
+0	707aa, >Watersipora_subatra... *
+>Cluster 458
+0	707aa, >Drosophila_innubila... *
+>Cluster 459
+0	707aa, >Iphiclides_podaliri... *
+>Cluster 460
+0	707aa, >Gnathostoma_spinige... *
+>Cluster 461
+0	707aa, >Schistosoma_margreb... *
+>Cluster 462
+0	706aa, >Echinops_telfairi_1... *
+1	612aa, >Echinops_telfairi_2... at 100.00%
+>Cluster 463
+0	706aa, >Latimeria_chalumnae... *
+>Cluster 464
+0	706aa, >Heteronotia_binoei_... *
+>Cluster 465
+0	706aa, >Pogona_vitticeps_1... *
+>Cluster 466
+0	706aa, >Hyla_sarda_1... *
+>Cluster 467
+0	706aa, >Leuciscus_waleckii_... *
+>Cluster 468
+0	706aa, >Trichomycterus_rosa... *
+>Cluster 469
+0	706aa, >Lampris_incognitus_... *
+>Cluster 470
+0	706aa, >Crassostrea_virgini... *
+>Cluster 471
+0	706aa, >Gigantopelta_aegis_... *
+>Cluster 472
+0	706aa, >Exaiptasia_diaphana... *
+>Cluster 473
+0	706aa, >Zeugodacus_cucurbit... *
+>Cluster 474
+0	706aa, >Armigeres_subalbatu... *
+>Cluster 475
+0	706aa, >Ochlerotatus_campto... *
+>Cluster 476
+0	706aa, >Scaptodrosophila_le... *
+>Cluster 477
+0	706aa, >Teleopsis_dalmanni_... *
+>Cluster 478
+0	706aa, >Toxorhynchites_ruti... *
+>Cluster 479
+0	706aa, >Topomyia_yanbarensi... *
+>Cluster 480
+0	706aa, >Wyeomyia_smithii_1... *
+>Cluster 481
+0	706aa, >Diaphorina_citri_1... *
+>Cluster 482
+0	706aa, >Linnemannia_zychae_... *
+>Cluster 483
+0	706aa, >Mortierella_alpina_... *
+>Cluster 484
+0	706aa, >Endogone_sp._FLASF5... *
+>Cluster 485
+0	706aa, >Mortierella_alpina_... *
+>Cluster 486
+0	706aa, >Mortierella_alpina_... *
+>Cluster 487
+0	706aa, >Dicrocoelium_dendri... *
+>Cluster 488
+0	706aa, >Funneliformis_geosp... *
+>Cluster 489
+0	705aa, >Ornithorhynchus_ana... *
+>Cluster 490
+0	705aa, >Ambystoma_mexicanum... *
+>Cluster 491
+0	705aa, >Myripristis_murdjan... *
+>Cluster 492
+0	705aa, >Centroberyx_gerrard... *
+>Cluster 493
+0	705aa, >Chanos_chanos_1... *
+>Cluster 494
+0	705aa, >Mizuhopecten_yessoe... *
+>Cluster 495
+0	705aa, >Asterias_rubens_1... *
+>Cluster 496
+0	705aa, >Mactra_antiquata_1... *
+>Cluster 497
+0	705aa, >Procambarus_clarkii... *
+>Cluster 498
+0	705aa, >Heterodera_schachti... *
+>Cluster 499
+0	705aa, >Buddleja_alternifol... *
+>Cluster 500
+0	705aa, >Elaeis_guineensis_1... *
+>Cluster 501
+0	705aa, >Chytriomyces_sp._MP... *
+>Cluster 502
+0	705aa, >Obelidium_mucronatu... *
+>Cluster 503
+0	704aa, >Denticeps_clupeoide... *
+>Cluster 504
+0	704aa, >Astyanax_mexicanus_... *
+>Cluster 505
+0	704aa, >Pygocentrus_nattere... *
+>Cluster 506
+0	704aa, >Hoplias_malabaricus... *
+>Cluster 507
+0	704aa, >Syngnathus_typhle_1... *
+>Cluster 508
+0	704aa, >Entelurus_aequoreus... *
+>Cluster 509
+0	704aa, >Sinocyclocheilus_rh... *
+>Cluster 510
+0	704aa, >Knipowitschia_cauca... *
+>Cluster 511
+0	704aa, >Boleophthalmus_pect... *
+1	610aa, >Boleophthalmus_pect... at 100.00%
+>Cluster 512
+0	704aa, >Ostrea_edulis_1... *
+>Cluster 513
+0	704aa, >Homarus_americanus_... *
+>Cluster 514
+0	704aa, >Nematostella_vecten... *
+>Cluster 515
+0	704aa, >Petrolisthes_cincti... *
+>Cluster 516
+0	704aa, >Ramazzottius_varieo... *
+>Cluster 517
+0	704aa, >Thrips_palmi_1... *
+>Cluster 518
+0	704aa, >Zingiber_officinale... *
+>Cluster 519
+0	703aa, >Mixophyes_fleayi_1... *
+>Cluster 520
+0	703aa, >Microcaecilia_unico... *
+>Cluster 521
+0	703aa, >Polypterus_senegalu... *
+>Cluster 522
+0	703aa, >Esox_lucius_1... *
+>Cluster 523
+0	703aa, >Sphaeramia_orbicula... *
+>Cluster 524
+0	703aa, >Staurois_parvus_1... *
+1	506aa, >Staurois_parvus_2... at 100.00%
+>Cluster 525
+0	703aa, >Synchiropus_splendi... *
+>Cluster 526
+0	703aa, >Corythoichthys_inte... *
+>Cluster 527
+0	703aa, >Clupea_harengus_1... *
+>Cluster 528
+0	703aa, >Periophthalmus_magn... *
+>Cluster 529
+0	703aa, >Eucyclogobius_newbe... *
+>Cluster 530
+0	703aa, >Lota_lota_1... *
+>Cluster 531
+0	703aa, >Lampetra_planeri_1... *
+>Cluster 532
+0	703aa, >Dermacentor_silvaru... *
+>Cluster 533
+0	703aa, >Hydra_vulgaris_1... *
+>Cluster 534
+0	703aa, >Zootermopsis_nevade... *
+>Cluster 535
+0	703aa, >Flustra_foliacea_1... *
+>Cluster 536
+0	703aa, >Cloeon_dipterum_1... *
+1	489aa, >Cloeon_dipterum_3... at 100.00%
+>Cluster 537
+0	703aa, >Pieris_rapae_1... *
+>Cluster 538
+0	703aa, >Drosophila_guanche_... *
+>Cluster 539
+0	703aa, >Meloidogyne_hapla_1... *
+>Cluster 540
+0	703aa, >Lobosporangium_tran... *
+>Cluster 541
+0	703aa, >Marchantia_polymorp... *
+>Cluster 542
+0	703aa, >Dendrobium_thyrsifl... *
+>Cluster 543
+0	702aa, >Polyodon_spathula_1... *
+>Cluster 544
+0	702aa, >Osmerus_mordax_1... *
+>Cluster 545
+0	702aa, >Brienomyrus_brachyi... *
+>Cluster 546
+0	702aa, >Seriola_lalandi_dor... *
+>Cluster 547
+0	702aa, >Thunnus_thynnus_1... *
+>Cluster 548
+0	702aa, >Melanotaenia_boesem... *
+>Cluster 549
+0	702aa, >Clinocottus_analis_... *
+>Cluster 550
+0	702aa, >Engraulis_encrasico... *
+>Cluster 551
+0	702aa, >Cebidichthys_violac... *
+>Cluster 552
+0	702aa, >Takifugu_bimaculatu... *
+>Cluster 553
+0	702aa, >Thalassophryne_amaz... *
+>Cluster 554
+0	702aa, >Pseudoliparis_swire... *
+>Cluster 555
+0	702aa, >Phyllopteryx_taenio... *
+>Cluster 556
+0	702aa, >Brachyistius_frenat... *
+>Cluster 557
+0	702aa, >Gadus_morhua_1... *
+>Cluster 558
+0	702aa, >Diploptera_punctata... *
+>Cluster 559
+0	702aa, >Macrosteles_quadril... *
+>Cluster 560
+0	702aa, >Drosophila_grimshaw... *
+>Cluster 561
+0	702aa, >Siphonaria_sp._JEL0... *
+>Cluster 562
+0	702aa, >Podila_clonocystis_... *
+>Cluster 563
+0	702aa, >Chytriomyces_confer... *
+>Cluster 564
+0	701aa, >Manis_pentadactyla_... *
+>Cluster 565
+0	701aa, >Toxotes_jaculatrix_... *
+>Cluster 566
+0	701aa, >Umbra_pygmaea_1... *
+>Cluster 567
+0	701aa, >Mastacembelus_armat... *
+>Cluster 568
+0	701aa, >Notolabrus_celidotu... *
+>Cluster 569
+0	701aa, >Epinephelus_fuscogu... *
+>Cluster 570
+0	701aa, >Cheilinus_undulatus... *
+>Cluster 571
+0	701aa, >Xiphias_gladius_1... *
+>Cluster 572
+0	701aa, >Semicossyphus_pulch... *
+>Cluster 573
+0	701aa, >Pempheris_klunzinge... *
+>Cluster 574
+0	701aa, >Solea_solea_1... *
+>Cluster 575
+0	701aa, >Cottoperca_gobio_1... *
+>Cluster 576
+0	701aa, >Dallia_pectoralis_1... *
+>Cluster 577
+0	701aa, >Stegastes_partitus_... *
+>Cluster 578
+0	701aa, >Centropristis_stria... *
+>Cluster 579
+0	701aa, >Enoplosus_armatus_1... *
+>Cluster 580
+0	701aa, >Anabas_testudineus_... *
+>Cluster 581
+0	701aa, >Halichoeres_trimacu... *
+>Cluster 582
+0	701aa, >Labrus_bergylta_1... *
+>Cluster 583
+0	701aa, >Brachionichthys_hir... *
+>Cluster 584
+0	701aa, >Pagothenia_borchgre... *
+>Cluster 585
+0	701aa, >Antennarius_striatu... *
+>Cluster 586
+0	701aa, >Anoplopoma_fimbria_... *
+>Cluster 587
+0	701aa, >Chaetodon_trifascia... *
+>Cluster 588
+0	701aa, >Gymnothorax_javanic... *
+>Cluster 589
+0	701aa, >Cololabis_saira_1... *
+>Cluster 590
+0	701aa, >Coilia_grayii_1... *
+>Cluster 591
+0	701aa, >Cyclopterus_lumpus_... *
+>Cluster 592
+0	701aa, >Hippocampus_comes_1... *
+>Cluster 593
+0	701aa, >Eleginops_maclovinu... *
+1	192aa, >Eleginops_maclovinu... at 100.00%
+>Cluster 594
+0	701aa, >Scatophagus_argus_1... *
+>Cluster 595
+0	701aa, >Monopterus_albus_1... *
+>Cluster 596
+0	701aa, >Larimichthys_crocea... *
+>Cluster 597
+0	701aa, >Lates_japonicus_1... *
+>Cluster 598
+0	701aa, >Perca_flavescens_1... *
+>Cluster 599
+0	701aa, >Dunckerocampus_dact... *
+>Cluster 600
+0	701aa, >Cyprinodon_variegat... *
+>Cluster 601
+0	701aa, >Echeneis_naucrates_... *
+>Cluster 602
+0	701aa, >Fundulus_heteroclit... *
+>Cluster 603
+0	701aa, >Merluccius_merlucci... *
+>Cluster 604
+0	701aa, >Sardina_pilchardus_... *
+>Cluster 605
+0	701aa, >Nematolebias_whitei... *
+>Cluster 606
+0	701aa, >Gouania_willdenowi_... *
+>Cluster 607
+0	701aa, >Saccostrea_cucculla... *
+>Cluster 608
+0	701aa, >Clytia_hemisphaeric... *
+>Cluster 609
+0	701aa, >Ixodes_persulcatus_... *
+>Cluster 610
+0	700aa, >Rhinatrema_bivittat... *
+>Cluster 611
+0	700aa, >Pyxicephalus_adsper... *
+>Cluster 612
+0	700aa, >Paralichthys_olivac... *
+>Cluster 613
+0	700aa, >Girardinichthys_mul... *
+>Cluster 614
+0	700aa, >Micropterus_salmoid... *
+>Cluster 615
+0	700aa, >Austrofundulus_limn... *
+>Cluster 616
+0	700aa, >Kryptolebias_marmor... *
+>Cluster 617
+0	700aa, >Nelusetta_ayraudi_1... *
+>Cluster 618
+0	700aa, >Alosa_sapidissima_1... *
+>Cluster 619
+0	700aa, >Cynoglossus_semilae... *
+>Cluster 620
+0	700aa, >Nothobranchius_furz... *
+>Cluster 621
+0	700aa, >Oryzias_melastigma_... *
+>Cluster 622
+0	700aa, >Penaeus_vannamei_1... *
+>Cluster 623
+0	700aa, >Daphnia_magna_1... *
+>Cluster 624
+0	700aa, >Phallusia_mammillat... *
+>Cluster 625
+0	700aa, >Phaedon_cochleariae... *
+>Cluster 626
+0	700aa, >Homalodisca_vitripe... *
+>Cluster 627
+0	700aa, >Halichondria_panice... *
+>Cluster 628
+0	700aa, >Drosophila_bipectin... *
+>Cluster 629
+0	700aa, >Trichinella_pseudos... *
+1	427aa, >Trichinella_pseudos... at 98.13%
+>Cluster 630
+0	700aa, >Thelazia_callipaeda... *
+>Cluster 631
+0	700aa, >Linnemannia_zychae_... *
+>Cluster 632
+0	700aa, >Vigna_angularis_var... *
+>Cluster 633
+0	700aa, >Polychytrium_aggreg... *
+>Cluster 634
+0	700aa, >Actinomortierella_a... *
+>Cluster 635
+0	699aa, >Galbula_dea_1... *
+>Cluster 636
+0	699aa, >Phrynocephalus_fors... *
+>Cluster 637
+0	699aa, >Rana_temporaria_1... *
+>Cluster 638
+0	699aa, >Anomalospiza_imberb... *
+>Cluster 639
+0	699aa, >Coregonus_suidteri_... *
+>Cluster 640
+0	699aa, >Xiphophorus_maculat... *
+>Cluster 641
+0	699aa, >Salarias_fasciatus_... *
+>Cluster 642
+0	699aa, >Oryzias_latipes_1... *
+>Cluster 643
+0	699aa, >Ridgeia_piscesae_1... *
+>Cluster 644
+0	699aa, >Ephydatia_muelleri_... *
+>Cluster 645
+0	699aa, >Drosophila_melanoga... *
+>Cluster 646
+0	699aa, >Drosophila_hydei_1... *
+>Cluster 647
+0	699aa, >Auanema_sp._JU1783_... *
+>Cluster 648
+0	699aa, >Coffea_arabica_1... *
+1	542aa, >Coffea_arabica_3... at 100.00%
+>Cluster 649
+0	698aa, >Amia_calva_1... *
+1	207aa, >Amia_calva_2... at 100.00%
+>Cluster 650
+0	698aa, >Aldrovandia_affinis... *
+>Cluster 651
+0	698aa, >Megalops_cyprinoide... *
+>Cluster 652
+0	698aa, >Leuresthes_tenuis_1... *
+>Cluster 653
+0	698aa, >Clunio_marinus_1... *
+>Cluster 654
+0	698aa, >Callosobruchus_macu... *
+>Cluster 655
+0	698aa, >Ditylenchus_destruc... *
+>Cluster 656
+0	698aa, >Brugia_malayi_1... *
+1	556aa, >Brugia_malayi_2... at 100.00%
+2	412aa, >Brugia_timori_1... at 100.00%
+>Cluster 657
+0	698aa, >Xanthoceras_sorbifo... *
+>Cluster 658
+0	698aa, >Acanthamoeba_castel... *
+>Cluster 659
+0	697aa, >Pelodiscus_sinensis... *
+>Cluster 660
+0	697aa, >Montipora_foliosa_1... *
+>Cluster 661
+0	697aa, >Dendronephthya_giga... *
+>Cluster 662
+0	697aa, >Parasteatoda_tepida... *
+1	601aa, >Parasteatoda_tepida... at 100.00%
+>Cluster 663
+0	697aa, >Ornithodoros_turica... *
+>Cluster 664
+0	697aa, >Anopheles_nili_1... *
+>Cluster 665
+0	697aa, >Phlebotomus_argenti... *
+>Cluster 666
+0	697aa, >Drosophila_bunnanda... *
+>Cluster 667
+0	697aa, >Lepeophtheirus_salm... *
+>Cluster 668
+0	697aa, >Condylostylus_longi... *
+>Cluster 669
+0	697aa, >Synchytrium_microba... *
+>Cluster 670
+0	696aa, >Pelobates_cultripes... *
+>Cluster 671
+0	696aa, >Amblyraja_radiata_1... *
+>Cluster 672
+0	696aa, >Lingula_anatina_1... *
+>Cluster 673
+0	696aa, >Penaeus_indicus_1... *
+>Cluster 674
+0	696aa, >Trichonephila_clavi... *
+>Cluster 675
+0	696aa, >Anopheles_cruzii_1... *
+>Cluster 676
+0	696aa, >Geranomyces_variabi... *
+>Cluster 677
+0	695aa, >Ptychodera_flava_1... *
+>Cluster 678
+0	695aa, >Caerostris_extrusa_... *
+>Cluster 679
+0	695aa, >Uloborus_diversus_1... *
+>Cluster 680
+0	695aa, >Sergentomyia_squami... *
+>Cluster 681
+0	695aa, >Tropilaelaps_merced... *
+>Cluster 682
+0	695aa, >Episyrphus_balteatu... *
+>Cluster 683
+0	695aa, >Rotaria_sp._Silwood... *
+>Cluster 684
+0	695aa, >Steinernema_hermaph... *
+>Cluster 685
+0	695aa, >Pelomyxa_schiedti_1... *
+>Cluster 686
+0	695aa, >Mortierella_sp._GBA... *
+>Cluster 687
+0	695aa, >Rhizophagus_irregul... *
+>Cluster 688
+0	695aa, >Arachis_hypogaea_5... *
+>Cluster 689
+0	694aa, >Muraenolepis_orangi... *
+>Cluster 690
+0	694aa, >Lottia_gigantea_1... *
+>Cluster 691
+0	694aa, >Argiope_bruennichi_... *
+>Cluster 692
+0	694aa, >Stylophora_pistilla... *
+>Cluster 693
+0	694aa, >Hermetia_illucens_1... *
+>Cluster 694
+0	694aa, >Rhizoclosmatium_sp.... *
+>Cluster 695
+0	694aa, >Rhamnella_rubrinerv... *
+>Cluster 696
+0	694aa, >Apatococcus_lobatus... *
+>Cluster 697
+0	693aa, >Chamberlinius_huali... *
+1	589aa, >Chamberlinius_huali... at 100.00%
+>Cluster 698
+0	693aa, >Phyllotreta_striola... *
+>Cluster 699
+0	693aa, >Frankliniella_fusca... *
+>Cluster 700
+0	693aa, >Chironomus_riparius... *
+1	577aa, >Chironomus_riparius... at 100.00%
+>Cluster 701
+0	693aa, >Lutzomyia_longipalp... *
+>Cluster 702
+0	693aa, >Pseudolycoriella_hy... *
+>Cluster 703
+0	693aa, >Rotaria_socialis_1... *
+>Cluster 704
+0	693aa, >Adineta_ricciae_1... *
+>Cluster 705
+0	693aa, >Rotaria_sordida_3... *
+>Cluster 706
+0	693aa, >Steinernema_carpoca... *
+>Cluster 707
+0	693aa, >Rhizophagus_clarus_... *
+>Cluster 708
+0	693aa, >Entomortierella_par... *
+>Cluster 709
+0	693aa, >Trebouxia_sp._C0004... *
+>Cluster 710
+0	692aa, >Harmonia_axyridis_1... *
+>Cluster 711
+0	692aa, >Artemia_franciscana... *
+>Cluster 712
+0	692aa, >Phlebotomus_papatas... *
+>Cluster 713
+0	692aa, >Megaselia_abdita_1... *
+>Cluster 714
+0	692aa, >Culicoides_brevitar... *
+>Cluster 715
+0	692aa, >Adineta_vaga_1... *
+>Cluster 716
+0	692aa, >Rotaria_sp._Silwood... *
+1	230aa, >Rotaria_sp._Silwood... at 100.00%
+2	295aa, >Rotaria_sp._Silwood... at 100.00%
+>Cluster 717
+0	692aa, >Rotaria_sp._Silwood... *
+>Cluster 718
+0	692aa, >Rotaria_sp._Silwood... *
+>Cluster 719
+0	692aa, >Rotaria_socialis_2... *
+>Cluster 720
+0	692aa, >Cucumis_melo_1... *
+>Cluster 721
+0	691aa, >Electrophorus_volta... *
+>Cluster 722
+0	691aa, >Gasterosteus_aculea... *
+>Cluster 723
+0	691aa, >Macrobrachium_rosen... *
+>Cluster 724
+0	691aa, >Anabrus_simplex_1... *
+>Cluster 725
+0	691aa, >Styela_clava_1... *
+>Cluster 726
+0	691aa, >Leptinotarsa_deceml... *
+>Cluster 727
+0	691aa, >Diabrotica_virgifer... *
+>Cluster 728
+0	691aa, >Oscarella_lobularis... *
+>Cluster 729
+0	691aa, >Polypedilum_vanderp... *
+>Cluster 730
+0	691aa, >Maniola_hyperantus_... *
+>Cluster 731
+0	691aa, >Meloidogyne_gramini... *
+>Cluster 732
+0	690aa, >Bufotes_viridis_1... *
+>Cluster 733
+0	690aa, >Triplophysa_tibetan... *
+1	602aa, >Triplophysa_tibetan... at 100.00%
+>Cluster 734
+0	690aa, >Diorhabda_sublineat... *
+>Cluster 735
+0	690aa, >Gonioctena_quinquep... *
+>Cluster 736
+0	690aa, >Loa_loa_1... *
+>Cluster 737
+0	690aa, >Trebouxia_sp._C0005... *
+>Cluster 738
+0	689aa, >Geotrypetes_seraphi... *
+>Cluster 739
+0	689aa, >Myrmeleon_formicari... *
+>Cluster 740
+0	689aa, >Trypoxylus_dichotom... *
+>Cluster 741
+0	689aa, >Piromyces_finnis_1... *
+>Cluster 742
+0	688aa, >Antedon_mediterrane... *
+>Cluster 743
+0	688aa, >Cryptolaemus_montro... *
+>Cluster 744
+0	688aa, >Folsomia_candida_1... *
+>Cluster 745
+0	688aa, >Ignelater_luminosus... *
+>Cluster 746
+0	688aa, >Aphelenchoides_aven... *
+>Cluster 747
+0	688aa, >Linnemannia_elongat... *
+>Cluster 748
+0	688aa, >Phycomyces_blakesle... *
+>Cluster 749
+0	687aa, >Luscinia_svecica_1... *
+>Cluster 750
+0	687aa, >Ephydatia_muelleri_... *
+>Cluster 751
+0	687aa, >Batrachochytrium_de... *
+>Cluster 752
+0	687aa, >Papaver_somniferum_... *
+>Cluster 753
+0	687aa, >Populus_alba_x_Popu... *
+>Cluster 754
+0	686aa, >Onychorhynchus_coro... *
+>Cluster 755
+0	686aa, >Myxine_glutinosa_1... *
+>Cluster 756
+0	686aa, >Anneissia_japonica_... *
+>Cluster 757
+0	686aa, >Bacillus_rossius_re... *
+>Cluster 758
+0	686aa, >Bradysia_coprophila... *
+>Cluster 759
+0	686aa, >Calcarisporiella_th... *
+>Cluster 760
+0	686aa, >Sorochytrium_milnes... *
+>Cluster 761
+0	685aa, >Crypturellus_undula... *
+>Cluster 762
+0	685aa, >Centruroides_sculpt... *
+>Cluster 763
+0	685aa, >Daphnia_pulex_1... *
+>Cluster 764
+0	685aa, >Capitella_teleta_1... *
+>Cluster 765
+0	685aa, >Phaedon_cochleariae... *
+>Cluster 766
+0	685aa, >Anoplophora_glabrip... *
+>Cluster 767
+0	685aa, >Anisakis_simplex_1... *
+>Cluster 768
+0	685aa, >Heterostelium_album... *
+>Cluster 769
+0	684aa, >Apodemus_speciosus_... *
+>Cluster 770
+0	684aa, >Tricholaema_leucome... *
+>Cluster 771
+0	684aa, >Tegillarca_granosa_... *
+>Cluster 772
+0	684aa, >Oedothorax_gibbosus... *
+>Cluster 773
+0	684aa, >Neocloeon_trianguli... *
+>Cluster 774
+0	684aa, >Dendroctonus_ponder... *
+>Cluster 775
+0	684aa, >Popillia_japonica_1... *
+>Cluster 776
+0	684aa, >Molorchus_minor_1... *
+>Cluster 777
+0	684aa, >Drosophila_immigran... *
+>Cluster 778
+0	684aa, >Amphimedon_queensla... *
+>Cluster 779
+0	684aa, >Aphelenchoides_bica... *
+>Cluster 780
+0	684aa, >Batrachochytrium_sa... *
+>Cluster 781
+0	684aa, >Manihot_esculenta_1... *
+>Cluster 782
+0	684aa, >Actinomortierella_w... *
+>Cluster 783
+0	684aa, >Batrachochytrium_sa... *
+>Cluster 784
+0	683aa, >Scleropages_formosu... *
+>Cluster 785
+0	683aa, >Henosepilachna_vigi... *
+>Cluster 786
+0	683aa, >Ceutorhynchus_assim... *
+>Cluster 787
+0	683aa, >Psylliodes_chrysoce... *
+>Cluster 788
+0	683aa, >Zaprionus_bogoriens... *
+>Cluster 789
+0	683aa, >Adineta_steineri_1... *
+>Cluster 790
+0	683aa, >Brachionus_calycifl... *
+>Cluster 791
+0	683aa, >Onchocerca_ochengi_... *
+>Cluster 792
+0	683aa, >Melastoma_candidum_... *
+>Cluster 793
+0	682aa, >Mytilus_edulis_1... *
+>Cluster 794
+0	682aa, >Corticium_candelabr... *
+>Cluster 795
+0	682aa, >Sitodiplosis_mosell... *
+>Cluster 796
+0	682aa, >Drosophila_rubida_1... *
+>Cluster 797
+0	682aa, >Bursaphelenchus_oki... *
+>Cluster 798
+0	682aa, >Gaertneriomyces_sem... *
+>Cluster 799
+0	682aa, >Salpingoeca_rosetta... *
+>Cluster 800
+0	682aa, >Polyrhizophydium_st... *
+>Cluster 801
+0	682aa, >Rhododendron_vialii... *
+>Cluster 802
+0	682aa, >Spirodela_intermedi... *
+>Cluster 803
+0	681aa, >Mionectes_macconnel... *
+>Cluster 804
+0	681aa, >Ischnura_elegans_1... *
+>Cluster 805
+0	681aa, >Xenia_sp._Carnegie2... *
+>Cluster 806
+0	681aa, >Euwallacea_fornicat... *
+>Cluster 807
+0	681aa, >Orchesella_dallaii_... *
+>Cluster 808
+0	681aa, >Tenebrio_molitor_1... *
+>Cluster 809
+0	681aa, >Hypothenemus_hampei... *
+>Cluster 810
+0	681aa, >Brassicogethes_aene... *
+>Cluster 811
+0	681aa, >Sycon_ciliatum_1... *
+>Cluster 812
+0	681aa, >Glossina_fuscipes_1... *
+>Cluster 813
+0	681aa, >Aphelenchoides_bess... *
+>Cluster 814
+0	681aa, >Aphelenchoides_fuji... *
+>Cluster 815
+0	681aa, >Turnera_subulata_1... *
+>Cluster 816
+0	680aa, >Engystomops_pustulo... *
+>Cluster 817
+0	680aa, >Agrilus_planipennis... *
+>Cluster 818
+0	680aa, >Dalotia_coriaria_1... *
+>Cluster 819
+0	680aa, >Euwallacea_similis_... *
+>Cluster 820
+0	680aa, >Orchesella_dallaii_... *
+>Cluster 821
+0	680aa, >Ladona_fulva_1... *
+>Cluster 822
+0	680aa, >Rhynchophorus_ferru... *
+>Cluster 823
+0	680aa, >Paramacrobiotus_met... *
+>Cluster 824
+0	680aa, >Aethina_tumida_1... *
+>Cluster 825
+0	680aa, >Blomia_tropicalis_1... *
+>Cluster 826
+0	680aa, >Acaulospora_morrowi... *
+>Cluster 827
+0	680aa, >Paragonimus_skrjabi... *
+>Cluster 828
+0	680aa, >Entomortierella_chl... *
+>Cluster 829
+0	680aa, >Halteromyces_radiat... *
+>Cluster 830
+0	679aa, >Gekko_japonicus_1... *
+>Cluster 831
+0	679aa, >Tetraodon_nigroviri... *
+>Cluster 832
+0	679aa, >Rhipicephalus_micro... *
+>Cluster 833
+0	679aa, >Orchesella_cincta_1... *
+>Cluster 834
+0	679aa, >Anthonomus_grandis_... *
+>Cluster 835
+0	679aa, >Contarinia_nasturti... *
+>Cluster 836
+0	679aa, >Rhamnusium_bicolor_... *
+>Cluster 837
+0	679aa, >Zostera_marina_1... *
+>Cluster 838
+0	679aa, >Mercurialis_annua_1... *
+>Cluster 839
+0	679aa, >Malus_domestica_1... *
+>Cluster 840
+0	679aa, >Coccomyxa_elongata_... *
+>Cluster 841
+0	679aa, >Gonapodya_prolifera... *
+>Cluster 842
+0	678aa, >Climacteris_rufus_1... *
+>Cluster 843
+0	678aa, >Nymphon_striatum_1... *
+>Cluster 844
+0	678aa, >Zophobas_morio_1... *
+>Cluster 845
+0	678aa, >Cylas_formicarius_1... *
+>Cluster 846
+0	678aa, >Cinara_cedri_1... *
+>Cluster 847
+0	678aa, >Olea_europaea_var._... *
+1	578aa, >Olea_europaea_var._... at 98.79%
+2	510aa, >Olea_europaea_subsp... at 99.80%
+>Cluster 848
+0	678aa, >Paraglomus_occultum... *
+>Cluster 849
+0	677aa, >Meganyctiphanes_nor... *
+>Cluster 850
+0	677aa, >Tribolium_madens_1... *
+>Cluster 851
+0	677aa, >Sitophilus_oryzae_1... *
+>Cluster 852
+0	677aa, >Aphis_craccivora_1... *
+>Cluster 853
+0	677aa, >Rhodnius_prolixus_1... *
+>Cluster 854
+0	676aa, >Patiria_miniata_1... *
+>Cluster 855
+0	676aa, >Ixodes_hexagonus_1... *
+>Cluster 856
+0	676aa, >Tribolium_castaneum... *
+>Cluster 857
+0	676aa, >Umbelopsis_sp._PMI_... *
+>Cluster 858
+0	676aa, >Haemonchus_contortu... *
+>Cluster 859
+0	676aa, >Humulus_lupulus_1... *
+>Cluster 860
+0	676aa, >Dictyocaulus_vivipa... *
+>Cluster 861
+0	675aa, >Coregonus_sp._balch... *
+>Cluster 862
+0	675aa, >Lycorma_delicatula_... *
+>Cluster 863
+0	675aa, >Litomosoides_sigmod... *
+>Cluster 864
+0	675aa, >Umbelopsis_sp._AD05... *
+>Cluster 865
+0	675aa, >Cladochytrium_repli... *
+>Cluster 866
+0	675aa, >Erythroxylum_novogr... *
+>Cluster 867
+0	675aa, >Mycotypha_africana_... *
+>Cluster 868
+0	675aa, >Adiantum_capillusve... *
+>Cluster 869
+0	674aa, >Canis_lupus_familia... *
+1	567aa, >Canis_lupus_familia... at 100.00%
+>Cluster 870
+0	674aa, >Pycnogonum_litorale... *
+>Cluster 871
+0	674aa, >Hetaerina_americana... *
+>Cluster 872
+0	674aa, >Trichoplax_adhaeren... *
+>Cluster 873
+0	674aa, >Drosophila_ironensi... *
+>Cluster 874
+0	674aa, >Trichuris_suis_1... *
+>Cluster 875
+0	674aa, >Thoreauomyces_humbo... *
+>Cluster 876
+0	674aa, >Rumex_salicifolius_... *
+>Cluster 877
+0	674aa, >Alnus_glutinosa_1... *
+>Cluster 878
+0	674aa, >Gongronella_butleri... *
+>Cluster 879
+0	674aa, >Chlamydoabsidia_pad... *
+>Cluster 880
+0	674aa, >Diploscapter_pachys... *
+>Cluster 881
+0	674aa, >Planctomycetota_bac... *
+>Cluster 882
+0	673aa, >Abscondita_terminal... *
+>Cluster 883
+0	673aa, >Bursaphelenchus_xyl... *
+>Cluster 884
+0	673aa, >Rhizomucor_pusillus... *
+>Cluster 885
+0	673aa, >Vaccinium_darrowii_... *
+>Cluster 886
+0	673aa, >Cannabis_sativa_1... *
+>Cluster 887
+0	673aa, >Cochlearia_groenlan... *
+>Cluster 888
+0	672aa, >Suricata_suricatta_... *
+>Cluster 889
+0	672aa, >Daktulosphaira_viti... *
+1	580aa, >Daktulosphaira_viti... at 99.66%
+>Cluster 890
+0	672aa, >Kerria_lacca_1... *
+>Cluster 891
+0	672aa, >Piptocephalis_tiegh... *
+>Cluster 892
+0	672aa, >Radiomyces_spectabi... *
+>Cluster 893
+0	672aa, >Erigeron_canadensis... *
+>Cluster 894
+0	672aa, >Phalaenopsis_equest... *
+>Cluster 895
+0	672aa, >Punica_granatum_1... *
+1	493aa, >Punica_granatum_3... at 99.59%
+>Cluster 896
+0	672aa, >Paspalum_notatum_va... *
+>Cluster 897
+0	672aa, >Melica_nutans_1... *
+>Cluster 898
+0	672aa, >Carica_papaya_1... *
+>Cluster 899
+0	672aa, >Brachypodium_distac... *
+>Cluster 900
+0	672aa, >Trifolium_pratense_... *
+>Cluster 901
+0	672aa, >Melastoma_candidum_... *
+>Cluster 902
+0	671aa, >Amazona_aestiva_1... *
+>Cluster 903
+0	671aa, >Hirundo_rustica_1... *
+>Cluster 904
+0	671aa, >Anguilla_anguilla_1... *
+>Cluster 905
+0	671aa, >Periophthalmus_magn... *
+>Cluster 906
+0	671aa, >Lytechinus_pictus_1... *
+>Cluster 907
+0	671aa, >Nicrophorus_vespill... *
+>Cluster 908
+0	671aa, >Pyrocoelia_pectoral... *
+>Cluster 909
+0	671aa, >Adelges_cooleyi_1... *
+>Cluster 910
+0	671aa, >Neodiprion_fabricii... *
+>Cluster 911
+0	671aa, >Trichinella_spirali... *
+>Cluster 912
+0	671aa, >Striga_hermonthica_... *
+>Cluster 913
+0	671aa, >Euphorbia_lathyris_... *
+>Cluster 914
+0	671aa, >Mucor_plumbeus_1... *
+>Cluster 915
+0	671aa, >Jatropha_curcas_1... *
+>Cluster 916
+0	671aa, >Phragmites_australi... *
+>Cluster 917
+0	671aa, >Zea_mays_1... *
+1	556aa, >Zea_mays_2... at 100.00%
+>Cluster 918
+0	671aa, >Mucor_velutinosus_1... *
+>Cluster 919
+0	671aa, >Nicotiana_attenuata... *
+>Cluster 920
+0	671aa, >Vitis_riparia_1... *
+>Cluster 921
+0	671aa, >Capsicum_annuum_1... *
+>Cluster 922
+0	671aa, >Stipagrostis_hirtig... *
+>Cluster 923
+0	671aa, >Tarenaya_hasslerian... *
+>Cluster 924
+0	671aa, >Quercus_suber_1... *
+>Cluster 925
+0	671aa, >Ulmus_minor_1... *
+>Cluster 926
+0	670aa, >Pleuronectes_plates... *
+>Cluster 927
+0	670aa, >Pocillopora_damicor... *
+>Cluster 928
+0	670aa, >Macrosiphum_euphorb... *
+>Cluster 929
+0	670aa, >Nesidiocoris_tenuis... *
+>Cluster 930
+0	670aa, >Cimex_lectularius_1... *
+>Cluster 931
+0	670aa, >Galendromus_occiden... *
+>Cluster 932
+0	670aa, >Adineta_ricciae_2... *
+>Cluster 933
+0	670aa, >Tripterygium_wilfor... *
+1	584aa, >Tripterygium_wilfor... at 98.12%
+>Cluster 934
+0	670aa, >Mucor_saturninus_1... *
+>Cluster 935
+0	670aa, >Cinchona_calisaya_1... *
+>Cluster 936
+0	670aa, >Stephania_japonica_... *
+>Cluster 937
+0	670aa, >Smallanthus_sonchif... *
+>Cluster 938
+0	670aa, >Withania_somnifera_... *
+>Cluster 939
+0	670aa, >Hordeum_vulgare_1... *
+>Cluster 940
+0	670aa, >Pyrinomonadaceae_ba... *
+>Cluster 941
+0	669aa, >Hemiprocne_comata_1... *
+>Cluster 942
+0	669aa, >Erythranthe_guttata... *
+>Cluster 943
+0	669aa, >Syncephalastrum_rac... *
+>Cluster 944
+0	669aa, >Lotus_japonicus_1... *
+>Cluster 945
+0	669aa, >Glycine_soja_1... *
+>Cluster 946
+0	669aa, >Dorcoceras_hygromet... *
+>Cluster 947
+0	669aa, >Olea_europaea_subsp... *
+>Cluster 948
+0	669aa, >Malania_oleifera_1... *
+>Cluster 949
+0	669aa, >Fraxinus_pennsylvan... *
+>Cluster 950
+0	669aa, >Astragalus_alpinus_... *
+>Cluster 951
+0	669aa, >Abrus_precatorius_1... *
+>Cluster 952
+0	669aa, >Bertholletia_excels... *
+>Cluster 953
+0	669aa, >Gastrolobium_bilobu... *
+>Cluster 954
+0	669aa, >Canna_indica_1... *
+>Cluster 955
+0	669aa, >Lupinus_albus_1... *
+>Cluster 956
+0	669aa, >Impatiens_glandulif... *
+>Cluster 957
+0	669aa, >Melia_azedarach_1... *
+>Cluster 958
+0	669aa, >Rubroshorea_leprosu... *
+>Cluster 959
+0	669aa, >Morus_notabilis_1... *
+>Cluster 960
+0	668aa, >Pelodiscus_sinensis... *
+>Cluster 961
+0	668aa, >Photinus_pyralis_1... *
+>Cluster 962
+0	668aa, >Andrographis_panicu... *
+>Cluster 963
+0	668aa, >Rehmannia_glutinosa... *
+>Cluster 964
+0	668aa, >Calluna_vulgaris_1... *
+>Cluster 965
+0	668aa, >Sesamum_indicum_1... *
+>Cluster 966
+0	668aa, >Circinella_minor_1... *
+>Cluster 967
+0	668aa, >Cuscuta_epithymum_1... *
+>Cluster 968
+0	668aa, >Rhynchospora_pubera... *
+>Cluster 969
+0	668aa, >Acacia_pycnantha_1... *
+>Cluster 970
+0	668aa, >Aristolochia_califo... *
+>Cluster 971
+0	668aa, >Amborella_trichopod... *
+>Cluster 972
+0	668aa, >Fragaria_vesca_subs... *
+>Cluster 973
+0	668aa, >Salvia_miltiorrhiza... *
+>Cluster 974
+0	668aa, >Viola_epipsila_1... *
+>Cluster 975
+0	668aa, >Populus_euphratica_... *
+>Cluster 976
+0	668aa, >Trapa_natans_1... *
+>Cluster 977
+0	668aa, >Prunus_armeniaca_1... *
+>Cluster 978
+0	668aa, >Pterospermum_kingtu... *
+>Cluster 979
+0	668aa, >Gossypium_mustelinu... *
+1	495aa, >Gossypium_hirsutum_... at 99.60%
+>Cluster 980
+0	668aa, >Cephalotus_follicul... *
+>Cluster 981
+0	668aa, >Liquidambar_formosa... *
+>Cluster 982
+0	668aa, >Morella_rubra_1... *
+>Cluster 983
+0	667aa, >Varanus_komodoensis... *
+>Cluster 984
+0	667aa, >Zingiber_officinale... *
+>Cluster 985
+0	667aa, >Papaver_californicu... *
+>Cluster 986
+0	667aa, >Triphyophyllum_pelt... *
+>Cluster 987
+0	667aa, >Primulina_huaijiens... *
+>Cluster 988
+0	667aa, >Oldenlandia_corymbo... *
+>Cluster 989
+0	667aa, >Apium_graveolens_1... *
+>Cluster 990
+0	667aa, >Corchorus_capsulari... *
+>Cluster 991
+0	667aa, >Dracocephalum_ruysc... *
+>Cluster 992
+0	667aa, >Perilla_frutescens_... *
+>Cluster 993
+0	667aa, >Juglans_regia_1... *
+>Cluster 994
+0	667aa, >Cryptomeria_japonic... *
+>Cluster 995
+0	667aa, >Nepenthes_gracilis_... *
+>Cluster 996
+0	667aa, >Daucus_carota_1... *
+>Cluster 997
+0	667aa, >Dioscorea_alata_1... *
+>Cluster 998
+0	667aa, >Eucalyptus_grandis_... *
+>Cluster 999
+0	667aa, >Aristolochia_fimbri... *
+>Cluster 1000
+0	667aa, >Canavalia_gladiata_... *
+>Cluster 1001
+0	667aa, >Nelumbo_nucifera_1... *
+>Cluster 1002
+0	667aa, >Lolium_rigidum_1... *
+>Cluster 1003
+0	667aa, >Dioscorea_zingibere... *
+>Cluster 1004
+0	666aa, >Pogoniulus_pusillus... *
+>Cluster 1005
+0	666aa, >Panulirus_ornatus_1... *
+>Cluster 1006
+0	666aa, >Sipha_flava_1... *
+>Cluster 1007
+0	666aa, >Planococcus_citri_1... *
+>Cluster 1008
+0	666aa, >Planococcus_citri_2... *
+>Cluster 1009
+0	666aa, >Escallonia_herrerae... *
+>Cluster 1010
+0	666aa, >Cornus_florida_1... *
+>Cluster 1011
+0	666aa, >Hibiscus_syriacus_1... *
+>Cluster 1012
+0	666aa, >Ficus_carica_1... *
+>Cluster 1013
+0	666aa, >Durio_zibethinus_1... *
+>Cluster 1014
+0	666aa, >Pisum_sativum_1... *
+>Cluster 1015
+0	666aa, >Actinomortierella_a... *
+>Cluster 1016
+0	665aa, >Oncorhynchus_mykiss... *
+>Cluster 1017
+0	665aa, >Laodelphax_striatel... *
+>Cluster 1018
+0	665aa, >Aquatica_leii_1... *
+>Cluster 1019
+0	665aa, >Asparagus_officinal... *
+>Cluster 1020
+0	665aa, >Cinnamomum_micranth... *
+>Cluster 1021
+0	665aa, >Ranunculus_cassubic... *
+>Cluster 1022
+0	665aa, >Cuscuta_campestris_... *
+>Cluster 1023
+0	665aa, >Galium_boreale_1... *
+>Cluster 1024
+0	665aa, >Enterobius_vermicul... *
+>Cluster 1025
+0	665aa, >Juncus_effusus_1... *
+>Cluster 1026
+0	665aa, >Ancistrocladus_abbr... *
+>Cluster 1027
+0	665aa, >Pistacia_vera_1... *
+>Cluster 1028
+0	665aa, >Phaseolus_coccineus... *
+>Cluster 1029
+0	665aa, >Platanthera_guangdo... *
+>Cluster 1030
+0	665aa, >Helianthus_annuus_1... *
+>Cluster 1031
+0	665aa, >Aquilegia_coerulea_... *
+1	578aa, >Aquilegia_coerulea_... at 100.00%
+>Cluster 1032
+0	665aa, >Momordica_charantia... *
+>Cluster 1033
+0	664aa, >Rhipicephalus_sangu... *
+>Cluster 1034
+0	664aa, >Halyomorpha_halys_1... *
+>Cluster 1035
+0	664aa, >Elysia_chlorotica_1... *
+>Cluster 1036
+0	664aa, >Rhodiola_kirilowii_... *
+>Cluster 1037
+0	664aa, >Macadamia_integrifo... *
+>Cluster 1038
+0	664aa, >Mucor_circinelloide... *
+>Cluster 1039
+0	664aa, >Mortierella_sp._AD0... *
+>Cluster 1040
+0	664aa, >Mangifera_indica_1... *
+>Cluster 1041
+0	664aa, >Phoenix_dactylifera... *
+>Cluster 1042
+0	663aa, >Saccoglossus_kowale... *
+>Cluster 1043
+0	663aa, >Nilaparvata_lugens_... *
+1	492aa, >Nilaparvata_lugens_... at 98.98%
+>Cluster 1044
+0	663aa, >Periplaneta_america... *
+>Cluster 1045
+0	663aa, >Lactuca_sativa_1... *
+>Cluster 1046
+0	663aa, >Protea_cynaroides_1... *
+>Cluster 1047
+0	662aa, >Frieseomelitta_vari... *
+>Cluster 1048
+0	662aa, >Pseudomyrmex_gracil... *
+>Cluster 1049
+0	662aa, >Lichtheimia_ornata_... *
+>Cluster 1050
+0	662aa, >Ipomoea_nil_1... *
+>Cluster 1051
+0	662aa, >Kappamyces_sp._JEL0... *
+>Cluster 1052
+0	249aa, >Terrisporobacter_hi... at 98.80%
+1	662aa, >Terrisporobacter_hi... *
+>Cluster 1053
+0	661aa, >Manacus_vitellinus_... *
+>Cluster 1054
+0	661aa, >Oppiella_nova_1... *
+>Cluster 1055
+0	661aa, >Capsaspora_owczarza... *
+>Cluster 1056
+0	661aa, >Senna_tora_1... *
+>Cluster 1057
+0	661aa, >Dichotomocladium_el... *
+>Cluster 1058
+0	660aa, >Rostratula_benghale... *
+>Cluster 1059
+0	660aa, >Acanthochromis_poly... *
+>Cluster 1060
+0	660aa, >Oopsacas_minuta_1... *
+>Cluster 1061
+0	660aa, >Basidiobolus_ranaru... *
+>Cluster 1062
+0	660aa, >Cokeromyces_recurva... *
+>Cluster 1063
+0	660aa, >Ziziphus_jujuba_var... *
+>Cluster 1064
+0	659aa, >Myotis_myotis_1... *
+>Cluster 1065
+0	659aa, >Dictyostelium_disco... *
+>Cluster 1066
+0	659aa, >Funneliformis_caled... *
+>Cluster 1067
+0	659aa, >Pilosella_lactucell... *
+>Cluster 1068
+0	658aa, >Oppia_nitens_2... *
+>Cluster 1069
+0	657aa, >Corvus_hawaiiensis_... *
+>Cluster 1070
+0	657aa, >Powellomyces_hirtus... *
+>Cluster 1071
+0	657aa, >Salvia_splendens_1... *
+>Cluster 1072
+0	656aa, >Actinia_tenebrosa_1... *
+>Cluster 1073
+0	656aa, >Dipteronia_sinensis... *
+>Cluster 1074
+0	656aa, >Physcomitrium_paten... *
+>Cluster 1075
+0	655aa, >Hypanus_sabinus_1... *
+>Cluster 1076
+0	655aa, >Ricinus_communis_1... *
+>Cluster 1077
+0	655aa, >Dictyostelium_firmi... *
+>Cluster 1078
+0	655aa, >Planctomycetota_bac... *
+>Cluster 1079
+0	654aa, >Haemorhous_mexicanu... *
+>Cluster 1080
+0	654aa, >Piptocephalis_cylin... *
+>Cluster 1081
+0	654aa, >Sphagnum_troendelag... *
+>Cluster 1082
+0	654aa, >Sesbania_bispinosa_... *
+>Cluster 1083
+0	654aa, >Rhizopus_stolonifer... *
+>Cluster 1084
+0	654aa, >Carex_littledalei_1... *
+>Cluster 1085
+0	654aa, >Leptotrombidium_del... *
+>Cluster 1086
+0	653aa, >Chloroceryle_aenea_... *
+>Cluster 1087
+0	653aa, >Citrus_sinensis_1... *
+>Cluster 1088
+0	653aa, >Anisodus_tanguticus... *
+>Cluster 1089
+0	652aa, >Copsychus_sechellar... *
+>Cluster 1090
+0	652aa, >Mucor_lusitanicus_1... *
+>Cluster 1091
+0	652aa, >Ananas_comosus_1... *
+>Cluster 1092
+0	651aa, >Narcine_bancroftii_... *
+>Cluster 1093
+0	651aa, >Bemisia_tabaci_1... *
+>Cluster 1094
+0	651aa, >Eretmocerus_hayati_... *
+>Cluster 1095
+0	651aa, >Parnassius_mnemosyn... *
+>Cluster 1096
+0	651aa, >Blastocladiella_bri... *
+>Cluster 1097
+0	650aa, >Acanthoscelides_obt... *
+1	275aa, >Acanthoscelides_obt... at 100.00%
+>Cluster 1098
+0	650aa, >Monomorium_pharaoni... *
+>Cluster 1099
+0	650aa, >Polysphondylium_vio... *
+>Cluster 1100
+0	650aa, >Entomortierella_bel... *
+>Cluster 1101
+0	650aa, >Heterobilharzia_ame... *
+>Cluster 1102
+0	650aa, >Haemonchus_contortu... *
+>Cluster 1103
+0	650aa, >Carpinus_fangiana_1... *
+>Cluster 1104
+0	649aa, >Geococcyx_californi... *
+>Cluster 1105
+0	649aa, >Dinothrombium_tinct... *
+>Cluster 1106
+0	649aa, >Danaus_chrysippus_1... *
+>Cluster 1107
+0	649aa, >Lunasporangiospora_... *
+>Cluster 1108
+0	648aa, >Salmo_salar_1... *
+>Cluster 1109
+0	648aa, >Colletes_gigas_1... *
+>Cluster 1110
+0	648aa, >Anoplolepis_gracili... *
+>Cluster 1111
+0	648aa, >Temnothorax_curvisp... *
+>Cluster 1112
+0	648aa, >Hylaeus_anthracinus... *
+1	559aa, >Hylaeus_anthracinus... at 100.00%
+>Cluster 1113
+0	648aa, >Dimorphilus_gyrocil... *
+>Cluster 1114
+0	648aa, >Terramyces_sp._JEL0... *
+>Cluster 1115
+0	648aa, >Zizania_palustris_1... *
+>Cluster 1116
+0	648aa, >Eragrostis_curvula_... *
+>Cluster 1117
+0	647aa, >Ixodes_ricinus_1... *
+>Cluster 1118
+0	647aa, >Megalopta_genalis_1... *
+>Cluster 1119
+0	647aa, >Camponotus_floridan... *
+>Cluster 1120
+0	647aa, >Vespula_vulgaris_1... *
+>Cluster 1121
+0	647aa, >Hevea_brasiliensis_... *
+>Cluster 1122
+0	647aa, >Gamsiella_multidiva... *
+>Cluster 1123
+0	647aa, >Mortierella_sp._AD0... *
+>Cluster 1124
+0	646aa, >Coryphaenoides_rupe... *
+>Cluster 1125
+0	646aa, >Nomia_melanderi_1... *
+>Cluster 1126
+0	646aa, >Dufourea_novaeangli... *
+>Cluster 1127
+0	646aa, >Nylanderia_fulva_1... *
+>Cluster 1128
+0	646aa, >Choanephora_cucurbi... *
+>Cluster 1129
+0	646aa, >Trebouxia_sp._C0009... *
+>Cluster 1130
+0	645aa, >Eufriesea_mexicana_... *
+>Cluster 1131
+0	645aa, >Xylocopa_violacea_1... *
+>Cluster 1132
+0	645aa, >Venturia_canescens_... *
+>Cluster 1133
+0	645aa, >Phymastichus_coffea... *
+>Cluster 1134
+0	645aa, >Eleusine_coracana_s... *
+>Cluster 1135
+0	645aa, >Podila_humilis_1... *
+>Cluster 1136
+0	645aa, >Gryganskiella_cysto... *
+>Cluster 1137
+0	645aa, >Linum_grandiflorum_... *
+>Cluster 1138
+0	644aa, >Ambystoma_mexicanum... *
+>Cluster 1139
+0	644aa, >Aphidius_gifuensis_... *
+>Cluster 1140
+0	644aa, >Bombus_pyrosoma_1... *
+1	554aa, >Bombus_terrestris_1... at 98.38%
+>Cluster 1141
+0	644aa, >Osmia_bicornis_bico... *
+>Cluster 1142
+0	644aa, >Anthophora_retusa_1... *
+>Cluster 1143
+0	644aa, >Dinoponera_quadrice... *
+>Cluster 1144
+0	644aa, >Planoprotostelium_f... *
+>Cluster 1145
+0	644aa, >Entomortierella_lig... *
+>Cluster 1146
+0	643aa, >Paramuricea_clavata... *
+>Cluster 1147
+0	643aa, >Apis_cerana_cerana_... *
+>Cluster 1148
+0	643aa, >Chelonus_insularis_... *
+>Cluster 1149
+0	643aa, >Cardiocondyla_obscu... *
+>Cluster 1150
+0	643aa, >Formica_exsecta_1... *
+>Cluster 1151
+0	643aa, >Drosophila_sulfurig... *
+>Cluster 1152
+0	643aa, >Hyaloraphidium_curv... *
+>Cluster 1153
+0	643aa, >Dissophora_ornata_1... *
+>Cluster 1154
+0	643aa, >Haplosporangium_sp.... *
+>Cluster 1155
+0	642aa, >Formicarius_rufipec... *
+>Cluster 1156
+0	642aa, >Pediculus_humanus_c... *
+>Cluster 1157
+0	642aa, >Microctonus_hyperod... *
+>Cluster 1158
+0	642aa, >Ceratina_calcarata_... *
+>Cluster 1159
+0	642aa, >Wasmannia_auropunct... *
+>Cluster 1160
+0	642aa, >Odontomachus_brunne... *
+>Cluster 1161
+0	642aa, >Hevea_brasiliensis_... *
+>Cluster 1162
+0	642aa, >Mortierella_sp._GBA... *
+>Cluster 1163
+0	641aa, >Microplitis_demolit... *
+>Cluster 1164
+0	641aa, >Orussus_abietinus_1... *
+>Cluster 1165
+0	641aa, >Solenopsis_invicta_... *
+>Cluster 1166
+0	641aa, >Linepithema_humile_... *
+>Cluster 1167
+0	641aa, >Harpegnathos_saltat... *
+>Cluster 1168
+0	641aa, >Odynerus_spinipes_1... *
+>Cluster 1169
+0	641aa, >Vespa_crabro_1... *
+>Cluster 1170
+0	641aa, >Cephus_cinctus_1... *
+>Cluster 1171
+0	641aa, >Eciton_burchellii_1... *
+>Cluster 1172
+0	641aa, >Syncephalis_plumiga... *
+>Cluster 1173
+0	641aa, >Podila_verticillata... *
+>Cluster 1174
+0	640aa, >Ploceus_nigricollis... *
+>Cluster 1175
+0	640aa, >Leptotrombidium_del... *
+>Cluster 1176
+0	640aa, >Araneus_ventricosus... *
+>Cluster 1177
+0	640aa, >Fopius_arisanus_1... *
+>Cluster 1178
+0	640aa, >Trichomalopsis_sarc... *
+>Cluster 1179
+0	640aa, >Ooceraea_biroi_1... *
+>Cluster 1180
+0	640aa, >Diachasmimorpha_lon... *
+>Cluster 1181
+0	640aa, >Polistes_exclamans_... *
+>Cluster 1182
+0	640aa, >Copidosoma_floridan... *
+>Cluster 1183
+0	640aa, >Diprion_similis_1... *
+>Cluster 1184
+0	640aa, >Vollenhovia_emeryi_... *
+>Cluster 1185
+0	639aa, >Ceratosolen_solmsi_... *
+>Cluster 1186
+0	639aa, >Cyphomyrmex_costatu... *
+>Cluster 1187
+0	639aa, >Pogonomyrmex_barbat... *
+>Cluster 1188
+0	639aa, >Mycetomoellerius_ze... *
+>Cluster 1189
+0	639aa, >Citrus_x_clementina... *
+>Cluster 1190
+0	638aa, >Homo_sapiens_3... *
+>Cluster 1191
+0	638aa, >Phocoena_phocoena_1... *
+>Cluster 1192
+0	638aa, >Capricornis_sumatra... *
+>Cluster 1193
+0	638aa, >Ochotona_curzoniae_... *
+>Cluster 1194
+0	638aa, >Athalia_rosae_1... *
+>Cluster 1195
+0	638aa, >Varroa_destructor_1... *
+>Cluster 1196
+0	638aa, >Prorops_nasuta_1... *
+>Cluster 1197
+0	638aa, >Acorus_gramineus_1... *
+>Cluster 1198
+0	637aa, >Pipistrellus_kuhlii... *
+>Cluster 1199
+0	637aa, >Crotalus_horridus_1... *
+>Cluster 1200
+0	637aa, >Diachasma_alloeum_1... *
+>Cluster 1201
+0	637aa, >Trichinella_nativa_... *
+1	431aa, >Trichinella_nelsoni... at 98.38%
+>Cluster 1202
+0	637aa, >Acrasis_kona_1... *
+>Cluster 1203
+0	637aa, >Sphenostylis_stenoc... *
+>Cluster 1204
+0	637aa, >Arachis_hypogaea_4... *
+>Cluster 1205
+0	636aa, >Ylistrum_balloti_1... *
+>Cluster 1206
+0	636aa, >Leptopilina_boulard... *
+>Cluster 1207
+0	636aa, >Gigaspora_rosea_1... *
+>Cluster 1208
+0	636aa, >Persea_americana_1... *
+>Cluster 1209
+0	635aa, >Leptopilina_heterot... *
+>Cluster 1210
+0	635aa, >Exocentrus_adspersu... *
+>Cluster 1211
+0	635aa, >Trichogramma_pretio... *
+>Cluster 1212
+0	634aa, >Rhynocoris_fuscipes... *
+>Cluster 1213
+0	634aa, >Notodromas_monacha_... *
+1	334aa, >Notodromas_monacha_... at 99.40%
+>Cluster 1214
+0	634aa, >Rhizoclosmatium_glo... *
+>Cluster 1215
+0	634aa, >Tepidisphaeraceae_b... *
+>Cluster 1216
+0	633aa, >Labeo_rohita_1... *
+>Cluster 1217
+0	633aa, >Mytilus_edulis_2... *
+>Cluster 1218
+0	633aa, >Panicum_virgatum_2... *
+>Cluster 1219
+0	632aa, >Papaver_nudicaule_1... *
+>Cluster 1220
+0	632aa, >Acer_yangbiense_1... *
+>Cluster 1221
+0	632aa, >Planctomycetota_bac... *
+>Cluster 1222
+0	631aa, >Ochotona_curzoniae_... *
+>Cluster 1223
+0	631aa, >Lamellibrachia_sats... *
+>Cluster 1224
+0	631aa, >Pirellula_sp._4... *
+>Cluster 1225
+0	630aa, >Argopecten_irradian... *
+>Cluster 1226
+0	630aa, >Victoria_cruziana_1... *
+>Cluster 1227
+0	630aa, >Actinomortierella_w... *
+>Cluster 1228
+0	629aa, >Schistocerca_nitens... *
+>Cluster 1229
+0	629aa, >Acytostelium_subglo... *
+>Cluster 1230
+0	629aa, >Pirellula_sp._5... *
+>Cluster 1231
+0	628aa, >Myotis_myotis_2... *
+>Cluster 1232
+0	628aa, >Fringilla_coelebs_1... *
+>Cluster 1233
+0	628aa, >Veronica_longifolia... *
+>Cluster 1234
+0	626aa, >Mauremys_mutica_1... *
+>Cluster 1235
+0	626aa, >Atractosteus_spatul... *
+>Cluster 1236
+0	626aa, >Hevea_brasiliensis_... *
+>Cluster 1237
+0	624aa, >Taeniopygia_guttata... *
+>Cluster 1238
+0	624aa, >Gigaspora_margarita... *
+1	559aa, >Gigaspora_margarita... at 98.03%
+>Cluster 1239
+0	623aa, >Gordionus_sp._m_RMF... *
+>Cluster 1240
+0	622aa, >Zosterops_borbonicu... *
+>Cluster 1241
+0	622aa, >Orchesella_cincta_2... *
+>Cluster 1242
+0	621aa, >Centroberyx_affinis... *
+>Cluster 1243
+0	621aa, >Cotesia_congregata_... *
+>Cluster 1244
+0	621aa, >Hevea_brasiliensis_... *
+>Cluster 1245
+0	620aa, >Dinothrombium_tinct... *
+>Cluster 1246
+0	620aa, >Ricinus_communis_2... *
+>Cluster 1247
+0	620aa, >Thecamonas_trahens_... *
+>Cluster 1248
+0	619aa, >Umbelopsis_sp._WA50... *
+>Cluster 1249
+0	619aa, >Trema_orientale_1... *
+>Cluster 1250
+0	619aa, >Candidatus_Aminicen... *
+>Cluster 1251
+0	618aa, >Phyllostomus_discol... *
+>Cluster 1252
+0	618aa, >Mortierella_sp._NVP... *
+>Cluster 1253
+0	618aa, >Candidatus_Kapaibac... *
+>Cluster 1254
+0	617aa, >Tepidisphaeraceae_b... *
+>Cluster 1255
+0	617aa, >Candidatus_Kapaibac... *
+>Cluster 1256
+0	616aa, >Myotis_brandtii_1... *
+>Cluster 1257
+0	616aa, >Pontoporia_blainvil... *
+>Cluster 1258
+0	616aa, >Oncorhynchus_clarki... *
+>Cluster 1259
+0	616aa, >Dermatophagoides_pt... *
+>Cluster 1260
+0	615aa, >Choloepus_didactylu... *
+>Cluster 1261
+0	615aa, >Hemitrygon_akajei_1... *
+>Cluster 1262
+0	615aa, >Megachile_rotundata... *
+>Cluster 1263
+0	613aa, >Zonotrichia_leucoph... *
+>Cluster 1264
+0	613aa, >Blattella_germanica... *
+>Cluster 1265
+0	613aa, >Helicostylum_pulchr... *
+>Cluster 1266
+0	612aa, >Emys_orbicularis_1... *
+>Cluster 1267
+0	612aa, >Locusta_migratoria_... *
+>Cluster 1268
+0	612aa, >Candidatus_Methylom... *
+>Cluster 1269
+0	611aa, >Mugilogobius_chulae... *
+>Cluster 1270
+0	611aa, >Eleutherodactylus_c... *
+>Cluster 1271
+0	611aa, >Glossina_fuscipes_2... *
+>Cluster 1272
+0	609aa, >Gymnodraco_acuticep... *
+>Cluster 1273
+0	608aa, >Alopecurus_aequalis... *
+>Cluster 1274
+0	608aa, >Candidatus_Rokuibac... *
+>Cluster 1275
+0	607aa, >Planctomycetota_bac... *
+>Cluster 1276
+0	606aa, >Mucor_ambiguus_1... *
+>Cluster 1277
+0	606aa, >Lobulomyces_angular... *
+>Cluster 1278
+0	605aa, >Dicaeum_eximium_1... *
+>Cluster 1279
+0	604aa, >Absidia_glauca_1... *
+>Cluster 1280
+0	603aa, >Cavia_porcellus_1... *
+>Cluster 1281
+0	603aa, >Citrus_sinensis_3... *
+>Cluster 1282
+0	602aa, >Kogia_breviceps_1... *
+>Cluster 1283
+0	602aa, >Rattus_norvegicus_1... *
+>Cluster 1284
+0	602aa, >Ovis_aries_1... *
+>Cluster 1285
+0	602aa, >Poecilia_latipinna_... *
+>Cluster 1286
+0	601aa, >Bolinopsis_micropte... *
+>Cluster 1287
+0	600aa, >Balaenoptera_physal... *
+>Cluster 1288
+0	600aa, >Prosopis_cineraria_... *
+>Cluster 1289
+0	599aa, >Carcharodon_carchar... *
+>Cluster 1290
+0	599aa, >Stegostoma_tigrinum... *
+>Cluster 1291
+0	597aa, >Medioppia_subpectin... *
+>Cluster 1292
+0	597aa, >Spodoptera_exigua_2... *
+>Cluster 1293
+0	597aa, >Modicella_reniformi... *
+>Cluster 1294
+0	596aa, >Centruroides_vittat... *
+>Cluster 1295
+0	595aa, >Cisticola_juncidis_... *
+>Cluster 1296
+0	595aa, >Handroanthus_impeti... *
+>Cluster 1297
+0	593aa, >Lerista_edwardsae_1... *
+>Cluster 1298
+0	593aa, >Dictyostelium_purpu... *
+>Cluster 1299
+0	593aa, >Coffea_arabica_2... *
+>Cluster 1300
+0	593aa, >Ananas_comosus_var.... *
+>Cluster 1301
+0	592aa, >Mortierella_alpina_... *
+>Cluster 1302
+0	591aa, >Camellia_sinensis_v... *
+>Cluster 1303
+0	591aa, >Olea_europaea_var._... *
+>Cluster 1304
+0	591aa, >Mortierella_alpina_... *
+>Cluster 1305
+0	589aa, >Ptychodera_flava_2... *
+>Cluster 1306
+0	589aa, >Nezara_viridula_1... *
+>Cluster 1307
+0	588aa, >Homo_sapiens_4... *
+>Cluster 1308
+0	587aa, >Molothrus_ater_1... *
+>Cluster 1309
+0	587aa, >Gordionus_sp._m_RMF... *
+>Cluster 1310
+0	587aa, >Papaver_somniferum_... *
+>Cluster 1311
+0	586aa, >Heterotrigona_itama... *
+>Cluster 1312
+0	586aa, >Panicum_virgatum_1... *
+>Cluster 1313
+0	586aa, >Ancylostoma_ceylani... *
+>Cluster 1314
+0	585aa, >Euphorbia_lathyris_... *
+>Cluster 1315
+0	585aa, >Punica_granatum_2... *
+>Cluster 1316
+0	585aa, >Angiostrongylus_cos... *
+>Cluster 1317
+0	585aa, >Planctomycetota_bac... *
+>Cluster 1318
+0	584aa, >Ficedula_albicollis... *
+>Cluster 1319
+0	584aa, >Gryllus_bimaculatus... *
+>Cluster 1320
+0	583aa, >Sturnus_vulgaris_1... *
+>Cluster 1321
+0	583aa, >Physcomitrium_paten... *
+>Cluster 1322
+0	583aa, >Populus_trichocarpa... *
+>Cluster 1323
+0	582aa, >Salvia_hispanica_1... *
+>Cluster 1324
+0	582aa, >Nicotiana_tabacum_1... *
+>Cluster 1325
+0	581aa, >Dipodomys_merriami_... *
+>Cluster 1326
+0	581aa, >Dentiscutata_erythr... *
+>Cluster 1327
+0	581aa, >Syncephalis_fuscata... *
+>Cluster 1328
+0	579aa, >Solanum_stoloniferu... *
+>Cluster 1329
+0	579aa, >Reevesia_pubescens_... *
+>Cluster 1330
+0	579aa, >Durio_zibethinus_2... *
+>Cluster 1331
+0	577aa, >Elysia_marginata_1... *
+>Cluster 1332
+0	577aa, >Candidatus_Methylom... *
+>Cluster 1333
+0	576aa, >Prunella_fulvescens... *
+>Cluster 1334
+0	576aa, >Rhodothermia_bacter... *
+>Cluster 1335
+0	575aa, >Merops_nubicus_1... *
+>Cluster 1336
+0	575aa, >Candidatus_Methylom... *
+>Cluster 1337
+0	574aa, >Calditrichota_bacte... *
+>Cluster 1338
+0	573aa, >Edolisoma_coerulesc... *
+>Cluster 1339
+0	573aa, >Pomacea_canaliculat... *
+>Cluster 1340
+0	573aa, >Triticum_dicoccoide... *
+>Cluster 1341
+0	572aa, >Bufo_gargarizans_1... *
+>Cluster 1342
+0	571aa, >Homo_sapiens_7... *
+1	255aa, >Homo_sapiens_8... at 100.00%
+>Cluster 1343
+0	571aa, >Enhydra_lutris_keny... *
+>Cluster 1344
+0	571aa, >Ochotona_curzoniae_... *
+>Cluster 1345
+0	571aa, >Capricornis_sumatra... *
+>Cluster 1346
+0	571aa, >Bufo_bufo_1... *
+>Cluster 1347
+0	571aa, >Pseudonaja_textilis... *
+1	98aa, >Notechis_scutatus_3... at 98.98%
+>Cluster 1348
+0	571aa, >Planctomycetota_bac... *
+>Cluster 1349
+0	568aa, >Malurus_melanocepha... *
+>Cluster 1350
+0	568aa, >Prunus_dulcis_1... *
+>Cluster 1351
+0	568aa, >Pyrinomonadaceae_ba... *
+>Cluster 1352
+0	567aa, >Iris_pallida_1... *
+>Cluster 1353
+0	567aa, >Gemmatimonadota_bac... *
+>Cluster 1354
+0	567aa, >Candidatus_Methylom... *
+>Cluster 1355
+0	565aa, >Planctomycetota_bac... *
+>Cluster 1356
+0	564aa, >Planctomycetota_bac... *
+>Cluster 1357
+0	563aa, >Nycticryphes_semico... *
+>Cluster 1358
+0	562aa, >Jacana_jacana_1... *
+>Cluster 1359
+0	562aa, >Origma_solitaria_1... *
+>Cluster 1360
+0	561aa, >Calonectris_boreali... *
+>Cluster 1361
+0	557aa, >Piaya_cayana_1... *
+>Cluster 1362
+0	557aa, >Gambusia_affinis_1... *
+>Cluster 1363
+0	557aa, >Schistosoma_japonic... *
+>Cluster 1364
+0	557aa, >Planctomycetota_bac... *
+>Cluster 1365
+0	556aa, >Phyllostomus_discol... *
+>Cluster 1366
+0	556aa, >Apolygus_lucorum_1... *
+>Cluster 1367
+0	552aa, >Huso_huso_1... *
+>Cluster 1368
+0	552aa, >Acyrthosiphon_pisum... *
+>Cluster 1369
+0	551aa, >Trichobilharzia_szi... *
+>Cluster 1370
+0	550aa, >Gryllus_bimaculatus... *
+>Cluster 1371
+0	550aa, >Rhagoletis_zephyria... *
+>Cluster 1372
+0	549aa, >Hevea_brasiliensis_... *
+>Cluster 1373
+0	548aa, >Salinivirga_cyanoba... *
+>Cluster 1374
+0	547aa, >Manacus_vitellinus_... *
+>Cluster 1375
+0	546aa, >bacterium_18... *
+>Cluster 1376
+0	545aa, >Schistosoma_bovis_1... *
+1	318aa, >Schistosoma_matthee... at 98.11%
+>Cluster 1377
+0	543aa, >Gossypium_arboreum_... *
+>Cluster 1378
+0	543aa, >Ancylostoma_ceylani... *
+>Cluster 1379
+0	542aa, >Fagus_crenata_1... *
+>Cluster 1380
+0	542aa, >Bacteroidota_bacter... *
+>Cluster 1381
+0	541aa, >Sinocyclocheilus_gr... *
+>Cluster 1382
+0	540aa, >bacterium_6... *
+>Cluster 1383
+0	539aa, >Notiomystis_cincta_... *
+>Cluster 1384
+0	538aa, >Rotaria_magnacalcar... *
+1	268aa, >Rotaria_magnacalcar... at 100.00%
+>Cluster 1385
+0	538aa, >bacterium_10... *
+>Cluster 1386
+0	538aa, >bacterium_14... *
+>Cluster 1387
+0	538aa, >bacterium_17... *
+>Cluster 1388
+0	537aa, >Cetraspora_pellucid... *
+>Cluster 1389
+0	537aa, >Bacteroidota_bacter... *
+>Cluster 1390
+0	537aa, >Arcicella_sp._LKC2W... *
+>Cluster 1391
+0	537aa, >Arcicella_sp._1... *
+>Cluster 1392
+0	536aa, >bacterium_8... *
+>Cluster 1393
+0	535aa, >Schistosoma_bovis_2... *
+>Cluster 1394
+0	534aa, >Bagarius_yarrelli_1... *
+>Cluster 1395
+0	533aa, >Turnix_velox_1... *
+>Cluster 1396
+0	533aa, >Phyllobates_terribi... *
+>Cluster 1397
+0	532aa, >Aquirufa_regiilacus... *
+>Cluster 1398
+0	531aa, >Naja_naja_1... *
+>Cluster 1399
+0	531aa, >Neolewinella_lacuna... *
+>Cluster 1400
+0	405aa, >Saprospiraceae_bact... at 98.77%
+1	531aa, >Saprospiraceae_bact... *
+>Cluster 1401
+0	530aa, >Adineta_steineri_5... *
+>Cluster 1402
+0	529aa, >Chrysochromulina_to... *
+>Cluster 1403
+0	529aa, >Gemmatales_bacteriu... *
+>Cluster 1404
+0	529aa, >Lewinella_sp._LCG00... *
+>Cluster 1405
+0	528aa, >Cloeon_dipterum_2... *
+>Cluster 1406
+0	528aa, >Sandaracinomonas_li... *
+>Cluster 1407
+0	468aa, >Candidatus_Sacchari... at 99.79%
+1	528aa, >Candidatus_Sacchari... *
+>Cluster 1408
+0	527aa, >Vicinamibacterales_... *
+>Cluster 1409
+0	526aa, >Diadema_antillarum_... *
+>Cluster 1410
+0	526aa, >Bacteroidota_bacter... *
+>Cluster 1411
+0	526aa, >Candidatus_Sacchari... *
+>Cluster 1412
+0	525aa, >Podarcis_lilfordi_1... *
+>Cluster 1413
+0	525aa, >Gemmatimonadota_bac... *
+>Cluster 1414
+0	525aa, >Planctomycetota_bac... *
+>Cluster 1415
+0	525aa, >Bacteroidales_bacte... *
+>Cluster 1416
+0	524aa, >Dictyocaulus_vivipa... *
+>Cluster 1417
+0	524aa, >Cucumis_melo_var._m... *
+>Cluster 1418
+0	524aa, >unclassified_Sphing... *
+>Cluster 1419
+0	524aa, >Sphingobacterium_sp... *
+>Cluster 1420
+0	523aa, >Xyrichtys_novacula_... *
+>Cluster 1421
+0	523aa, >Planctomycetota_bac... *
+>Cluster 1422
+0	522aa, >bacterium_13... *
+>Cluster 1423
+0	522aa, >Thermoanaerobaculia... *
+>Cluster 1424
+0	521aa, >Acidobacteriota_bac... *
+>Cluster 1425
+0	520aa, >Orthonyx_spaldingii... *
+>Cluster 1426
+0	520aa, >Dinoponera_quadrice... *
+>Cluster 1427
+0	283aa, >Siphonobacter_aquae... at 99.65%
+1	520aa, >Siphonobacter_aquae... *
+>Cluster 1428
+0	519aa, >Lingula_anatina_2... *
+>Cluster 1429
+0	519aa, >Bacteroidales_bacte... *
+>Cluster 1430
+0	518aa, >Candidatus_Aminicen... *
+>Cluster 1431
+0	517aa, >Ancylostoma_caninum... *
+>Cluster 1432
+0	517aa, >Candidatus_Aminicen... *
+>Cluster 1433
+0	517aa, >Candidatus_Sacchari... *
+>Cluster 1434
+0	517aa, >Candidatus_Aminicen... *
+>Cluster 1435
+0	451aa, >Candidatus_Aminicen... at 100.00%
+1	517aa, >Candidatus_Sacchari... *
+>Cluster 1436
+0	516aa, >Candidatus_Aminicen... *
+>Cluster 1437
+0	516aa, >Pirellula_sp._10... *
+>Cluster 1438
+0	515aa, >Trichobilharzia_reg... *
+>Cluster 1439
+0	515aa, >Gemmatimonadota_bac... *
+>Cluster 1440
+0	515aa, >Candidatus_Aminicen... *
+>Cluster 1441
+0	515aa, >Candidatus_Sacchari... *
+>Cluster 1442
+0	515aa, >Candidatus_Aminicen... *
+>Cluster 1443
+0	515aa, >Candidatus_Aminicen... *
+>Cluster 1444
+0	515aa, >Candidatus_Aminicen... *
+>Cluster 1445
+0	515aa, >Acidobacteriota_bac... *
+>Cluster 1446
+0	515aa, >Candidatus_Sacchari... *
+>Cluster 1447
+0	515aa, >Candidatus_Aminicen... *
+>Cluster 1448
+0	515aa, >Candidatus_Sacchari... *
+>Cluster 1449
+0	515aa, >Planctomycetaceae_b... *
+>Cluster 1450
+0	515aa, >Acidobacteriota_bac... *
+>Cluster 1451
+0	514aa, >Phyllostomus_discol... *
+>Cluster 1452
+0	514aa, >Lucifuga_dentata_1... *
+>Cluster 1453
+0	514aa, >Trebouxia_sp._A12_1... *
+>Cluster 1454
+0	514aa, >Candidatus_Sacchari... *
+>Cluster 1455
+0	514aa, >Candidatus_Aminicen... *
+>Cluster 1456
+0	514aa, >Candidatus_Acidifer... *
+>Cluster 1457
+0	513aa, >Aegithalos_caudatus... *
+>Cluster 1458
+0	513aa, >Candidatus_Aminicen... *
+>Cluster 1459
+0	513aa, >Candidatus_Aminicen... *
+>Cluster 1460
+0	513aa, >Candidatus_Desulfal... *
+>Cluster 1461
+0	513aa, >Candidatus_Aminicen... *
+>Cluster 1462
+0	513aa, >Candidatus_Acidifer... *
+>Cluster 1463
+0	255aa, >Candidatus_Aminicen... at 98.82%
+1	382aa, >Acidobacteriota_bac... at 98.43%
+2	513aa, >Acidobacteriota_bac... *
+>Cluster 1464
+0	512aa, >Candidatus_Aminicen... *
+>Cluster 1465
+0	512aa, >Candidatus_Aminicen... *
+>Cluster 1466
+0	512aa, >Acidobacteriota_bac... *
+>Cluster 1467
+0	512aa, >Acidobacteriota_bac... *
+>Cluster 1468
+0	512aa, >Candidatus_Aminicen... *
+>Cluster 1469
+0	512aa, >Candidatus_Acidifer... *
+>Cluster 1470
+0	511aa, >Limulus_polyphemus_... *
+>Cluster 1471
+0	511aa, >Acidimicrobiales_ba... *
+>Cluster 1472
+0	510aa, >Candidatus_Aminicen... *
+>Cluster 1473
+0	510aa, >Candidatus_Aminicen... *
+>Cluster 1474
+0	510aa, >Candidatus_Aminicen... *
+>Cluster 1475
+0	510aa, >Candidatus_Solibact... *
+>Cluster 1476
+0	510aa, >Candidatus_Aminicen... *
+>Cluster 1477
+0	509aa, >Salvia_splendens_2... *
+>Cluster 1478
+0	509aa, >Candidatus_Aminicen... *
+>Cluster 1479
+0	509aa, >Bacteroidales_bacte... *
+>Cluster 1480
+0	509aa, >Candidatus_Aminicen... *
+>Cluster 1481
+0	509aa, >Candidatus_Aminicen... *
+>Cluster 1482
+0	509aa, >Candidatus_Omnitrop... *
+>Cluster 1483
+0	508aa, >Gossypium_barbadens... *
+>Cluster 1484
+0	508aa, >Acidobacteriota_bac... *
+>Cluster 1485
+0	508aa, >Bacteroidales_bacte... *
+>Cluster 1486
+0	508aa, >Candidatus_Aminicen... *
+>Cluster 1487
+0	508aa, >Planctomycetota_bac... *
+>Cluster 1488
+0	508aa, >Candidatus_Aminicen... *
+>Cluster 1489
+0	260aa, >Ignavibacteriaceae_... at 99.62%
+1	346aa, >Ignavibacteriaceae_... at 100.00%
+2	422aa, >Ignavibacteriaceae_... at 100.00%
+3	508aa, >Ignavibacteriales_b... *
+>Cluster 1490
+0	507aa, >Longimicrobiales_ba... *
+>Cluster 1491
+0	507aa, >Candidatus_Aminicen... *
+>Cluster 1492
+0	507aa, >Candidatus_Aminicen... *
+>Cluster 1493
+0	507aa, >Candidatus_Aminicen... *
+>Cluster 1494
+0	259aa, >Candidatus_Aminicen... at 100.00%
+1	507aa, >Candidatus_Aminicen... *
+>Cluster 1495
+0	507aa, >Acidobacteriota_bac... *
+>Cluster 1496
+0	507aa, >Candidatus_Aminicen... *
+>Cluster 1497
+0	507aa, >bacterium_12... *
+>Cluster 1498
+0	507aa, >Prevotellaceae_bact... *
+>Cluster 1499
+0	507aa, >Acidobacteriota_bac... *
+>Cluster 1500
+0	506aa, >Holothuria_leucospi... *
+>Cluster 1501
+0	506aa, >Macrostomum_lignano... *
+>Cluster 1502
+0	506aa, >Candidatus_Aminicen... *
+>Cluster 1503
+0	506aa, >Porphyromonadaceae_... *
+>Cluster 1504
+0	506aa, >Candidatus_Aminicen... *
+>Cluster 1505
+0	506aa, >Candidatus_Aminicen... *
+>Cluster 1506
+0	506aa, >Clostridiales_bacte... *
+>Cluster 1507
+0	506aa, >Candidatus_Krumholz... *
+>Cluster 1508
+0	506aa, >Candidatus_Aminicen... *
+>Cluster 1509
+0	506aa, >Candidatus_Aminicen... *
+>Cluster 1510
+0	505aa, >Pristionchus_mayeri... *
+>Cluster 1511
+0	505aa, >Candidatus_Aminicen... *
+>Cluster 1512
+0	505aa, >Acidobacteriota_bac... *
+>Cluster 1513
+0	505aa, >Candidatus_Aminicen... *
+>Cluster 1514
+0	505aa, >Candidatus_Aminicen... *
+>Cluster 1515
+0	505aa, >Candidatus_Aminicen... *
+>Cluster 1516
+0	505aa, >bacterium_5... *
+>Cluster 1517
+0	505aa, >Bacteroidota_bacter... *
+>Cluster 1518
+0	505aa, >Candidatus_Aminicen... *
+>Cluster 1519
+0	505aa, >Candidatus_Aminicen... *
+>Cluster 1520
+0	418aa, >Candidatus_Aminicen... at 98.09%
+1	505aa, >Candidatus_Aminicen... *
+>Cluster 1521
+0	505aa, >Candidatus_Aminicen... *
+>Cluster 1522
+0	505aa, >Candidatus_Aminicen... *
+>Cluster 1523
+0	505aa, >Candidatus_Aminicen... *
+>Cluster 1524
+0	505aa, >Candidatus_Aminicen... *
+>Cluster 1525
+0	505aa, >Candidatus_Aminicen... *
+>Cluster 1526
+0	505aa, >Candidatus_Aminicen... *
+>Cluster 1527
+0	505aa, >Bacteroidetes_bacte... *
+>Cluster 1528
+0	505aa, >bacterium_15... *
+>Cluster 1529
+0	505aa, >Candidatus_Aminicen... *
+>Cluster 1530
+0	504aa, >Champsocephalus_gun... *
+>Cluster 1531
+0	504aa, >Bacteroidota_bacter... *
+>Cluster 1532
+0	504aa, >Candidatus_Aminicen... *
+>Cluster 1533
+0	504aa, >Planctomycetota_bac... *
+>Cluster 1534
+0	504aa, >Vicinamibacterales_... *
+>Cluster 1535
+0	504aa, >Candidatus_Aminicen... *
+>Cluster 1536
+0	504aa, >Polyangia_bacterium... *
+>Cluster 1537
+0	503aa, >Bacteroidota_bacter... *
+>Cluster 1538
+0	503aa, >uncultured_Draconib... *
+>Cluster 1539
+0	503aa, >Candidatus_Aminicen... *
+>Cluster 1540
+0	503aa, >Bacteroidales_bacte... *
+>Cluster 1541
+0	503aa, >Pirellula_sp._2... *
+>Cluster 1542
+0	503aa, >Candidatus_Aviriken... *
+>Cluster 1543
+0	503aa, >Ignavibacteriales_b... *
+>Cluster 1544
+0	503aa, >Candidatus_Aminicen... *
+>Cluster 1545
+0	503aa, >bacterium_16... *
+>Cluster 1546
+0	502aa, >Carboxylicivirga_ag... *
+>Cluster 1547
+0	502aa, >Bacteroidales_bacte... *
+>Cluster 1548
+0	502aa, >Bacteroidales_bacte... *
+>Cluster 1549
+0	502aa, >Candidatus_Aminicen... *
+>Cluster 1550
+0	502aa, >Bacteroidales_bacte... *
+>Cluster 1551
+0	502aa, >Candidatus_Aminicen... *
+>Cluster 1552
+0	502aa, >Bacteroidales_bacte... *
+>Cluster 1553
+0	502aa, >Bacteroidota_bacter... *
+>Cluster 1554
+0	502aa, >Bacteroidales_bacte... *
+>Cluster 1555
+0	502aa, >Bacteroidales_bacte... *
+>Cluster 1556
+0	307aa, >Planctomycetota_bac... at 99.02%
+1	502aa, >Pirellula_sp._11... *
+>Cluster 1557
+0	501aa, >Bacteroidales_bacte... *
+>Cluster 1558
+0	501aa, >Bacteroidales_bacte... *
+>Cluster 1559
+0	501aa, >Bacteroidales_bacte... *
+>Cluster 1560
+0	501aa, >Bacteroidales_bacte... *
+>Cluster 1561
+0	217aa, >Bacteroidales_bacte... at 100.00%
+1	501aa, >Bacteroidales_bacte... *
+>Cluster 1562
+0	501aa, >Bacteroidales_bacte... *
+>Cluster 1563
+0	501aa, >Carboxylicivirga_ta... *
+>Cluster 1564
+0	501aa, >Bacteroidales_bacte... *
+>Cluster 1565
+0	501aa, >uncultured_Parabact... *
+>Cluster 1566
+0	501aa, >bacterium_3... *
+>Cluster 1567
+0	501aa, >Bacteroidales_bacte... *
+>Cluster 1568
+0	501aa, >Bacteroidales_bacte... *
+>Cluster 1569
+0	501aa, >Bacteroidales_bacte... *
+>Cluster 1570
+0	501aa, >Tannerellaceae_bact... *
+>Cluster 1571
+0	501aa, >Candidatus_Aminicen... *
+>Cluster 1572
+0	501aa, >Bacteroidales_bacte... *
+>Cluster 1573
+0	501aa, >Pirellulaceae_bacte... *
+>Cluster 1574
+0	501aa, >Pirellula_sp._7... *
+>Cluster 1575
+0	501aa, >Pirellula_sp._8... *
+>Cluster 1576
+0	501aa, >Marinoscillum_sp._1... *
+>Cluster 1577
+0	423aa, >Bacteroidales_bacte... at 99.76%
+1	501aa, >Bacteroidales_bacte... *
+>Cluster 1578
+0	500aa, >Columba_guinea_1... *
+>Cluster 1579
+0	500aa, >Bacteroidales_bacte... *
+>Cluster 1580
+0	500aa, >Bacteroidia_bacteri... *
+>Cluster 1581
+0	500aa, >Bacteroidales_bacte... *
+>Cluster 1582
+0	500aa, >Bacteroidales_bacte... *
+>Cluster 1583
+0	500aa, >Bacteroidales_bacte... *
+>Cluster 1584
+0	500aa, >Bacteroidales_bacte... *
+>Cluster 1585
+0	500aa, >Bacteroidia_bacteri... *
+>Cluster 1586
+0	500aa, >Bacteroidales_bacte... *
+>Cluster 1587
+0	500aa, >Bacteroidales_bacte... *
+>Cluster 1588
+0	500aa, >Bacteroidota_bacter... *
+>Cluster 1589
+0	500aa, >Bacteroidetes_bacte... *
+>Cluster 1590
+0	500aa, >Bacteroidota_bacter... *
+>Cluster 1591
+0	500aa, >Bacteroidia_bacteri... *
+>Cluster 1592
+0	500aa, >Bacteroidales_bacte... *
+>Cluster 1593
+0	500aa, >Bacteroidota_bacter... *
+>Cluster 1594
+0	500aa, >Bacteroidales_bacte... *
+>Cluster 1595
+0	500aa, >Tannerellaceae_bact... *
+>Cluster 1596
+0	500aa, >Candidatus_Zhuqueib... *
+>Cluster 1597
+0	499aa, >Apostichopus_japoni... *
+>Cluster 1598
+0	499aa, >Bacteroidales_bacte... *
+>Cluster 1599
+0	432aa, >Bacteroidota_bacter... at 99.77%
+1	499aa, >Bacteroidota_bacter... *
+>Cluster 1600
+0	499aa, >bacterium_1... *
+>Cluster 1601
+0	499aa, >Bacteroidales_bacte... *
+>Cluster 1602
+0	499aa, >Bacteroidales_bacte... *
+>Cluster 1603
+0	499aa, >Bacteroidia_bacteri... *
+>Cluster 1604
+0	499aa, >Bacteroidales_bacte... *
+>Cluster 1605
+0	259aa, >Pirellula_sp._1... at 98.84%
+1	499aa, >Pirellula_sp._3... *
+>Cluster 1606
+0	499aa, >Candidatus_Aminicen... *
+>Cluster 1607
+0	499aa, >Mariniblastus_fucic... *
+>Cluster 1608
+0	498aa, >Hylia_prasina_1... *
+>Cluster 1609
+0	498aa, >Sinocyclocheilus_an... *
+>Cluster 1610
+0	498aa, >Bacteroidota_bacter... *
+>Cluster 1611
+0	498aa, >Carboxylicivirga_li... *
+>Cluster 1612
+0	498aa, >Chloroflexota_bacte... *
+>Cluster 1613
+0	498aa, >Tenuifilaceae_bacte... *
+>Cluster 1614
+0	498aa, >Algoriphagus_sp._SE... *
+>Cluster 1615
+0	497aa, >Thiohalospira_sp._1... *
+>Cluster 1616
+0	497aa, >Bacteroidales_bacte... *
+>Cluster 1617
+0	497aa, >Bacteroidota_bacter... *
+>Cluster 1618
+0	497aa, >Bacteroidales_bacte... *
+>Cluster 1619
+0	497aa, >Carboxylicivirga_sp... *
+>Cluster 1620
+0	497aa, >Carboxylicivirga_me... *
+>Cluster 1621
+0	497aa, >bacterium_4... *
+>Cluster 1622
+0	497aa, >Acidobacteriota_bac... *
+>Cluster 1623
+0	497aa, >Spirosoma_profusum_... *
+>Cluster 1624
+0	496aa, >Myotis_myotis_4... *
+>Cluster 1625
+0	496aa, >Prolixibacteraceae_... *
+>Cluster 1626
+0	496aa, >Candidatus_Kapaibac... *
+>Cluster 1627
+0	496aa, >Carboxylicivirga_ma... *
+>Cluster 1628
+0	496aa, >Acidobacteriota_bac... *
+>Cluster 1629
+0	496aa, >Pirellulales_bacter... *
+>Cluster 1630
+0	496aa, >Candidatus_Aminicen... *
+>Cluster 1631
+0	496aa, >Planctomycetota_bac... *
+>Cluster 1632
+0	495aa, >Bacteroidales_bacte... *
+>Cluster 1633
+0	495aa, >Draconibacterium_sp... *
+>Cluster 1634
+0	495aa, >Prolixibacteraceae_... *
+>Cluster 1635
+0	495aa, >Bacteroidota_bacter... *
+>Cluster 1636
+0	495aa, >Ignavibacteriales_b... *
+>Cluster 1637
+0	494aa, >Bacteroidales_bacte... *
+>Cluster 1638
+0	494aa, >Bacteroidales_bacte... *
+>Cluster 1639
+0	494aa, >Maribellus_comscasi... *
+>Cluster 1640
+0	494aa, >Bacteroidota_bacter... *
+>Cluster 1641
+0	212aa, >Bacteroidales_bacte... at 99.53%
+1	494aa, >Bacteroidales_bacte... *
+>Cluster 1642
+0	494aa, >Mariniblastus_sp._1... *
+>Cluster 1643
+0	204aa, >Candidatus_Aminicen... at 99.51%
+1	494aa, >Candidatus_Aminicen... *
+>Cluster 1644
+0	297aa, >Bacteroidota_bacter... at 99.33%
+1	493aa, >Bacteroidales_bacte... *
+>Cluster 1645
+0	493aa, >Bacteroidales_bacte... *
+>Cluster 1646
+0	493aa, >Bacteroidota_bacter... *
+>Cluster 1647
+0	493aa, >Draconibacterium_se... *
+>Cluster 1648
+0	493aa, >Prolixibacteraceae_... *
+>Cluster 1649
+0	493aa, >Bacteroidales_bacte... *
+>Cluster 1650
+0	493aa, >Ignavibacteriaceae_... *
+>Cluster 1651
+0	493aa, >Marinilabiliaceae_b... *
+>Cluster 1652
+0	492aa, >Candidatus_Aminicen... *
+>Cluster 1653
+0	492aa, >Prolixibacteraceae_... *
+>Cluster 1654
+0	492aa, >Draconibacterium_sp... *
+>Cluster 1655
+0	492aa, >Prolixibacteraceae_... *
+>Cluster 1656
+0	492aa, >Bacteroidales_bacte... *
+>Cluster 1657
+0	492aa, >Aquipluma_nitroredu... *
+>Cluster 1658
+0	492aa, >Prolixibacteraceae_... *
+>Cluster 1659
+0	492aa, >Odoribacter_sp._1... *
+>Cluster 1660
+0	492aa, >Prolixibacteraceae_... *
+>Cluster 1661
+0	492aa, >Prolixibacteraceae_... *
+>Cluster 1662
+0	492aa, >Bacteroidales_bacte... *
+>Cluster 1663
+0	492aa, >Prolixibacteraceae_... *
+>Cluster 1664
+0	492aa, >Prolixibacteraceae_... *
+>Cluster 1665
+0	492aa, >Prolixibacteraceae_... *
+>Cluster 1666
+0	492aa, >Prolixibacteraceae_... *
+>Cluster 1667
+0	492aa, >Culturomica_massili... *
+>Cluster 1668
+0	492aa, >Candidatus_Aminicen... *
+>Cluster 1669
+0	492aa, >Planctomycetota_bac... *
+>Cluster 1670
+0	492aa, >Candidatus_Aminicen... *
+>Cluster 1671
+0	492aa, >Acidobacteriota_bac... *
+>Cluster 1672
+0	491aa, >Sitta_europaea_1... *
+>Cluster 1673
+0	491aa, >Mucuna_pruriens_1... *
+>Cluster 1674
+0	491aa, >Bacteroidetes_bacte... *
+>Cluster 1675
+0	491aa, >Draconibacterium_sp... *
+>Cluster 1676
+0	491aa, >Prolixibacteraceae_... *
+>Cluster 1677
+0	491aa, >Draconibacterium_sp... *
+>Cluster 1678
+0	263aa, >Prolixibacteraceae_... at 99.62%
+1	491aa, >Prolixibacteraceae_... *
+>Cluster 1679
+0	491aa, >Maribellus_luteus_1... *
+>Cluster 1680
+0	491aa, >uncultured_Draconib... *
+>Cluster 1681
+0	491aa, >Maribellus_sp._YY47... *
+>Cluster 1682
+0	491aa, >Prolixibacteraceae_... *
+>Cluster 1683
+0	491aa, >Bacteroidales_bacte... *
+>Cluster 1684
+0	491aa, >Candidatus_Aminicen... *
+>Cluster 1685
+0	491aa, >Bacteroidia_bacteri... *
+>Cluster 1686
+0	491aa, >Candidatus_Sacchari... *
+>Cluster 1687
+0	491aa, >Armatimonadota_bact... *
+>Cluster 1688
+0	490aa, >Cnemophilus_loriae_... *
+>Cluster 1689
+0	490aa, >Lanius_ludovicianus... *
+>Cluster 1690
+0	490aa, >Belonocnema_kinseyi... *
+>Cluster 1691
+0	490aa, >Ancylostoma_caninum... *
+>Cluster 1692
+0	490aa, >Linnemannia_schmuck... *
+>Cluster 1693
+0	490aa, >Bacteroidetes_bacte... *
+>Cluster 1694
+0	490aa, >Mariniphaga_sp._2... *
+>Cluster 1695
+0	490aa, >Prolixibacteraceae_... *
+>Cluster 1696
+0	490aa, >Bacteroidia_bacteri... *
+>Cluster 1697
+0	490aa, >Perlabentimonas_gra... *
+>Cluster 1698
+0	490aa, >Draconibacterium_ae... *
+>Cluster 1699
+0	490aa, >Bacteroidota_bacter... *
+>Cluster 1700
+0	490aa, >uncultured_Draconib... *
+>Cluster 1701
+0	490aa, >Tenuifilaceae_bacte... *
+>Cluster 1702
+0	490aa, >Maribellus_sedimini... *
+>Cluster 1703
+0	490aa, >Tangfeifania_divers... *
+>Cluster 1704
+0	490aa, >Maribellus_mangrovi... *
+>Cluster 1705
+0	490aa, >Draconibacterium_sp... *
+>Cluster 1706
+0	490aa, >Butyricimonas_parav... *
+>Cluster 1707
+0	490aa, >Pirellulaceae_bacte... *
+>Cluster 1708
+0	489aa, >Larinioides_sclopet... *
+>Cluster 1709
+0	489aa, >Mariniphaga_anaerop... *
+>Cluster 1710
+0	489aa, >Bacteroidia_bacteri... *
+>Cluster 1711
+0	489aa, >Marinilabiliales_ba... *
+>Cluster 1712
+0	488aa, >Dendroctonus_ponder... *
+>Cluster 1713
+0	488aa, >Powellomyces_hirtus... *
+>Cluster 1714
+0	488aa, >Bacteroidales_bacte... *
+>Cluster 1715
+0	488aa, >Tenuifilaceae_bacte... *
+>Cluster 1716
+0	488aa, >Tenuifilaceae_bacte... *
+>Cluster 1717
+0	488aa, >Bacteroidales_bacte... *
+>Cluster 1718
+0	488aa, >Tangfeifania_sp._1... *
+>Cluster 1719
+0	399aa, >Butyricimonas_faeci... at 99.00%
+1	488aa, >Butyricimonas_1... *
+>Cluster 1720
+0	487aa, >Draconibacterium_sp... *
+>Cluster 1721
+0	486aa, >Draconibacterium_sp... *
+>Cluster 1722
+0	486aa, >Draconibacterium_or... *
+>Cluster 1723
+0	486aa, >uncultured_Draconib... *
+>Cluster 1724
+0	486aa, >Tenuifilum_sp._1... *
+>Cluster 1725
+0	486aa, >Cyclobacteriaceae_b... *
+>Cluster 1726
+0	485aa, >Papilio_polytes_1... *
+>Cluster 1727
+0	485aa, >Blyttiomyces_helicu... *
+>Cluster 1728
+0	485aa, >Ignavibacteriota_ba... *
+>Cluster 1729
+0	484aa, >Acidobacteriota_bac... *
+>Cluster 1730
+0	482aa, >Dimorphilus_gyrocil... *
+>Cluster 1731
+0	480aa, >Prolixibacteraceae_... *
+>Cluster 1732
+0	480aa, >Acidobacteriota_bac... *
+>Cluster 1733
+0	480aa, >Fidelibacterota_bac... *
+>Cluster 1734
+0	480aa, >bacterium_11... *
+>Cluster 1735
+0	480aa, >Fidelibacterota_bac... *
+>Cluster 1736
+0	478aa, >Cyprinus_carpio_4... *
+1	110aa, >Cyprinus_carpio_7... at 98.18%
+>Cluster 1737
+0	477aa, >Armatimonadota_bact... *
+>Cluster 1738
+0	477aa, >Candidatus_Aminicen... *
+>Cluster 1739
+0	476aa, >Prolixibacteraceae_... *
+>Cluster 1740
+0	476aa, >Acidobacteriota_bac... *
+>Cluster 1741
+0	475aa, >Prolixibacteraceae_... *
+>Cluster 1742
+0	474aa, >Todus_mexicanus_1... *
+>Cluster 1743
+0	474aa, >Candidatus_Sacchari... *
+>Cluster 1744
+0	474aa, >Planctomycetota_bac... *
+>Cluster 1745
+0	473aa, >Cymbomonas_tetramit... *
+>Cluster 1746
+0	472aa, >Goodea_atripinnis_1... *
+>Cluster 1747
+0	472aa, >Bacteroidetes_bacte... *
+>Cluster 1748
+0	472aa, >Romboutsia_sp._1... *
+>Cluster 1749
+0	470aa, >Struthidea_cinerea_... *
+>Cluster 1750
+0	469aa, >Leucopsar_rothschil... *
+>Cluster 1751
+0	469aa, >Salix_purpurea_1... *
+>Cluster 1752
+0	469aa, >Candidatus_Aminicen... *
+>Cluster 1753
+0	469aa, >Romboutsia_sp._3... *
+>Cluster 1754
+0	467aa, >Nesospiza_acunhae_1... *
+>Cluster 1755
+0	467aa, >Corvus_moneduloides... *
+>Cluster 1756
+0	467aa, >Candidatus_Zixiibac... *
+>Cluster 1757
+0	465aa, >Oncorhynchus_mykiss... *
+>Cluster 1758
+0	465aa, >Polypterus_senegalu... *
+>Cluster 1759
+0	465aa, >Soboliphyme_baturin... *
+>Cluster 1760
+0	465aa, >Acorus_calamus_1... *
+>Cluster 1761
+0	465aa, >Fimbriimonadaceae_b... *
+>Cluster 1762
+0	464aa, >Mortierella_polycep... *
+>Cluster 1763
+0	462aa, >Bacteroidales_bacte... *
+>Cluster 1764
+0	461aa, >Bacteroidales_bacte... *
+>Cluster 1765
+0	459aa, >Candidatus_Aminicen... *
+>Cluster 1766
+0	458aa, >Bacteroidota_bacter... *
+>Cluster 1767
+0	456aa, >Amblyomma_americanu... *
+>Cluster 1768
+0	456aa, >Candidatus_Aminicen... *
+>Cluster 1769
+0	453aa, >Aromia_moschata_1... *
+>Cluster 1770
+0	453aa, >Schistosoma_japonic... *
+>Cluster 1771
+0	451aa, >Molossus_molossus_1... *
+>Cluster 1772
+0	449aa, >Myotis_myotis_3... *
+>Cluster 1773
+0	449aa, >Onchocerca_flexuosa... *
+>Cluster 1774
+0	448aa, >Xyrauchen_texanus_2... *
+>Cluster 1775
+0	448aa, >Longimicrobiales_ba... *
+1	393aa, >Gemmatimonadota_bac... at 98.73%
+>Cluster 1776
+0	448aa, >Plebeiibacterium_ma... *
+>Cluster 1777
+0	447aa, >Sphaeroforma_arctic... *
+>Cluster 1778
+0	447aa, >Kappamyces_sp._JEL0... *
+>Cluster 1779
+0	446aa, >Ascaphus_truei_3... *
+>Cluster 1780
+0	446aa, >Fragaria_x_ananassa... *
+>Cluster 1781
+0	445aa, >Candidatus_Aminicen... *
+>Cluster 1782
+0	444aa, >Bacteroidota_bacter... *
+>Cluster 1783
+0	444aa, >Planctomycetota_bac... *
+>Cluster 1784
+0	442aa, >Conger_conger_1... *
+>Cluster 1785
+0	441aa, >Haemonchus_placei_1... *
+>Cluster 1786
+0	441aa, >Candidatus_Aminicen... *
+>Cluster 1787
+0	439aa, >Eurytemora_carollee... *
+>Cluster 1788
+0	439aa, >Draconibacterium_sp... *
+>Cluster 1789
+0	438aa, >Scomber_scombrus_1... *
+>Cluster 1790
+0	438aa, >Ranitomeya_imitator... *
+>Cluster 1791
+0	438aa, >Thamnocephalis_spha... *
+>Cluster 1792
+0	435aa, >Rubus_argutus_1... *
+>Cluster 1793
+0	435aa, >Citrus_x_changshanh... *
+>Cluster 1794
+0	433aa, >Eleutherodactylus_c... *
+>Cluster 1795
+0	432aa, >Priapulus_caudatus_... *
+>Cluster 1796
+0	432aa, >Prunus_mume_1... *
+>Cluster 1797
+0	430aa, >Holotrichia_oblita_... *
+>Cluster 1798
+0	430aa, >Clostridium_sp._1... *
+>Cluster 1799
+0	429aa, >Escallonia_herrerae... *
+>Cluster 1800
+0	428aa, >Cytophagales_bacter... *
+>Cluster 1801
+0	427aa, >Ceuthmochares_aereu... *
+>Cluster 1802
+0	427aa, >Candidatus_Aminicen... *
+>Cluster 1803
+0	426aa, >Hemiscyllium_ocella... *
+>Cluster 1804
+0	426aa, >Draconibacterium_sp... *
+>Cluster 1805
+0	425aa, >Hypocryptadius_cinn... *
+>Cluster 1806
+0	425aa, >Echinostoma_caproni... *
+>Cluster 1807
+0	424aa, >Cathartes_aura_1... *
+>Cluster 1808
+0	424aa, >Oncorhynchus_nerka_... *
+>Cluster 1809
+0	424aa, >bacterium_9... *
+>Cluster 1810
+0	424aa, >Bacteroidales_bacte... *
+>Cluster 1811
+0	422aa, >Hymenochirus_boettg... *
+>Cluster 1812
+0	422aa, >Bacteroidales_bacte... *
+>Cluster 1813
+0	421aa, >Acanthaster_planci_... *
+>Cluster 1814
+0	421aa, >Bacteroidota_bacter... *
+>Cluster 1815
+0	420aa, >Ramphastos_sulfurat... *
+>Cluster 1816
+0	420aa, >Bacteroidales_bacte... *
+>Cluster 1817
+0	419aa, >Balneolaceae_bacter... *
+>Cluster 1818
+0	418aa, >Acidobacteriota_bac... *
+>Cluster 1819
+0	414aa, >Candidatus_Odinarch... *
+>Cluster 1820
+0	413aa, >Puma_concolor_1... *
+>Cluster 1821
+0	412aa, >Prolixibacteraceae_... *
+>Cluster 1822
+0	412aa, >Bacteroidales_bacte... *
+>Cluster 1823
+0	412aa, >Planctomycetota_bac... *
+>Cluster 1824
+0	410aa, >Clostridia_bacteriu... *
+>Cluster 1825
+0	409aa, >Candidatus_Heimdall... *
+>Cluster 1826
+0	409aa, >Candidatus_Hodarcha... *
+>Cluster 1827
+0	293aa, >Pseudomonadota_bact... at 98.98%
+1	409aa, >Bdellovibrionota_ba... *
+>Cluster 1828
+0	409aa, >Pseudomonadota_bact... *
+>Cluster 1829
+0	406aa, >Ataeniobius_toweri_... *
+>Cluster 1830
+0	406aa, >Hirundo_rustica_rus... *
+>Cluster 1831
+0	406aa, >Lithospermum_erythr... *
+>Cluster 1832
+0	405aa, >Candidatus_Aminicen... *
+>Cluster 1833
+0	404aa, >Bacteroidales_bacte... *
+>Cluster 1834
+0	404aa, >Bacteroidia_bacteri... *
+>Cluster 1835
+0	290aa, >Tenuifilaceae_bacte... at 100.00%
+1	404aa, >Tenuifilaceae_bacte... *
+>Cluster 1836
+0	402aa, >Brugia_malayi_3... *
+>Cluster 1837
+0	401aa, >Melospiza_melodia_m... *
+>Cluster 1838
+0	401aa, >Diaphorina_citri_3... *
+>Cluster 1839
+0	401aa, >Planctomycetota_bac... *
+>Cluster 1840
+0	400aa, >Candidatus_Sacchari... *
+>Cluster 1841
+0	399aa, >Schistosoma_margreb... *
+>Cluster 1842
+0	399aa, >Scylla_paramamosain... *
+>Cluster 1843
+0	399aa, >Bacteroidales_bacte... *
+>Cluster 1844
+0	399aa, >Pirellulales_bacter... *
+>Cluster 1845
+0	398aa, >Corvus_kubaryi_1... *
+>Cluster 1846
+0	397aa, >Petaurus_breviceps_... *
+>Cluster 1847
+0	397aa, >Ancylostoma_duodena... *
+>Cluster 1848
+0	397aa, >Draconibacterium_sp... *
+>Cluster 1849
+0	397aa, >Bacteroidales_bacte... *
+>Cluster 1850
+0	395aa, >Rhodiola_kirilowii_... *
+>Cluster 1851
+0	394aa, >Ephemera_danica_1... *
+>Cluster 1852
+0	394aa, >Candidatus_Aminicen... *
+>Cluster 1853
+0	388aa, >Camellia_sinensis_v... *
+>Cluster 1854
+0	387aa, >Pitta_sordida_1... *
+>Cluster 1855
+0	387aa, >Schistosoma_japonic... *
+>Cluster 1856
+0	387aa, >Henneguya_salminico... *
+>Cluster 1857
+0	387aa, >Pistacia_integerrim... *
+>Cluster 1858
+0	386aa, >Bacteroidota_bacter... *
+>Cluster 1859
+0	383aa, >Scyliorhinus_toraza... *
+>Cluster 1860
+0	383aa, >Patescibacteria_gro... *
+>Cluster 1861
+0	378aa, >Rotaria_sordida_4... *
+>Cluster 1862
+0	376aa, >Polyplax_serrata_1... *
+>Cluster 1863
+0	376aa, >Cylicostephanus_gol... *
+>Cluster 1864
+0	375aa, >Parcubacteria_group... *
+>Cluster 1865
+0	373aa, >Melozone_crissalis_... *
+>Cluster 1866
+0	372aa, >Garra_rufa_1... *
+>Cluster 1867
+0	371aa, >Xiphorhynchus_elega... *
+>Cluster 1868
+0	370aa, >Prolixibacteraceae_... *
+>Cluster 1869
+0	370aa, >candidate_division_... *
+>Cluster 1870
+0	367aa, >Rousettus_aegyptiac... *
+>Cluster 1871
+0	367aa, >Prolixibacteraceae_... *
+>Cluster 1872
+0	365aa, >Candidatus_Acidifer... *
+>Cluster 1873
+0	362aa, >Ooceraea_biroi_2... *
+>Cluster 1874
+0	361aa, >Linum_grandiflorum_... *
+>Cluster 1875
+0	361aa, >Mya_arenaria_2... *
+>Cluster 1876
+0	360aa, >Acanthoscelides_obt... *
+>Cluster 1877
+0	359aa, >Drosophila_busckii_... *
+>Cluster 1878
+0	357aa, >Rotaria_magnacalcar... *
+>Cluster 1879
+0	356aa, >Limosa_lapponica_ba... *
+>Cluster 1880
+0	355aa, >Isosphaeraceae_bact... *
+>Cluster 1881
+0	354aa, >Myotis_myotis_5... *
+>Cluster 1882
+0	352aa, >Chthonomonadaceae_b... *
+>Cluster 1883
+0	348aa, >Rhipicephalus_micro... *
+>Cluster 1884
+0	347aa, >Candidatus_Terrybac... *
+>Cluster 1885
+0	346aa, >Lutibacter_sp._1... *
+>Cluster 1886
+0	344aa, >Planctomycetota_bac... *
+>Cluster 1887
+0	342aa, >Acipenser_sinensis_... *
+>Cluster 1888
+0	341aa, >Sinocyclocheilus_an... *
+>Cluster 1889
+0	341aa, >Flavobacteria_bacte... *
+>Cluster 1890
+0	338aa, >Mytilus_galloprovin... *
+>Cluster 1891
+0	338aa, >Homalodisca_vitripe... *
+>Cluster 1892
+0	338aa, >Flavobacterium_sp._... *
+>Cluster 1893
+0	338aa, >Flavobacterium_frig... *
+>Cluster 1894
+0	337aa, >Lutibacter_sp._A80_... *
+>Cluster 1895
+0	337aa, >Cloacibacterium_sp.... *
+>Cluster 1896
+0	337aa, >Lutibacter_sp._A64_... *
+>Cluster 1897
+0	336aa, >Aequorivita_1... *
+>Cluster 1898
+0	336aa, >Aequorivita_marina_... *
+>Cluster 1899
+0	334aa, >Pirellula_sp._12... *
+>Cluster 1900
+0	332aa, >Trichinella_nelsoni... *
+>Cluster 1901
+0	332aa, >Pirellula_staleyi_1... *
+>Cluster 1902
+0	331aa, >Elizabethkingia_sp.... *
+>Cluster 1903
+0	330aa, >Bacteroidota_bacter... *
+>Cluster 1904
+0	328aa, >Notothenia_coriicep... *
+>Cluster 1905
+0	327aa, >Homalodisca_vitripe... *
+>Cluster 1906
+0	326aa, >Bacteroidota_bacter... *
+>Cluster 1907
+0	324aa, >Tenuifilaceae_bacte... *
+>Cluster 1908
+0	323aa, >Candidatus_Thermoch... *
+>Cluster 1909
+0	321aa, >Rotaria_magnacalcar... *
+>Cluster 1910
+0	321aa, >Clitoria_ternatea_1... *
+>Cluster 1911
+0	319aa, >Pongo_abelii_1... *
+>Cluster 1912
+0	316aa, >Polyplax_serrata_3... *
+>Cluster 1913
+0	315aa, >Ixodes_persulcatus_... *
+>Cluster 1914
+0	226aa, >Pirellula_sp._6... at 99.56%
+1	315aa, >Pirellula_sp._9... *
+>Cluster 1915
+0	314aa, >Melanerpes_formiciv... *
+>Cluster 1916
+0	314aa, >Bacteroidota_bacter... *
+>Cluster 1917
+0	312aa, >Lasius_niger_1... *
+>Cluster 1918
+0	312aa, >Bacteroidetes_bacte... *
+>Cluster 1919
+0	311aa, >Cyprinus_carpio_3... *
+>Cluster 1920
+0	310aa, >Salix_purpurea_2... *
+1	236aa, >Salix_suchowensis_1... at 98.31%
+>Cluster 1921
+0	309aa, >Candidatus_Aminicen... *
+>Cluster 1922
+0	305aa, >Oncorhynchus_keta_1... *
+>Cluster 1923
+0	304aa, >Ipomoea_batatas_1... *
+>Cluster 1924
+0	304aa, >Parabacteroides_sp.... *
+>Cluster 1925
+0	302aa, >Sinocyclocheilus_an... *
+>Cluster 1926
+0	302aa, >Candidula_unifascia... *
+>Cluster 1927
+0	302aa, >Cyamophila_willieti... *
+>Cluster 1928
+0	302aa, >Thermodesulfobacter... *
+>Cluster 1929
+0	299aa, >Pseudomonadota_bact... *
+>Cluster 1930
+0	298aa, >Gryllus_longicercus... *
+>Cluster 1931
+0	298aa, >Porites_evermanni_1... *
+>Cluster 1932
+0	297aa, >Scomber_scombrus_2... *
+>Cluster 1933
+0	296aa, >Candidatus_Acidifer... *
+>Cluster 1934
+0	295aa, >Acidobacteriota_bac... *
+>Cluster 1935
+0	293aa, >Mariniphaga_sp._1... *
+>Cluster 1936
+0	293aa, >Bacteroidales_bacte... *
+>Cluster 1937
+0	293aa, >Bacteroidales_bacte... *
+>Cluster 1938
+0	293aa, >Lewinellaceae_bacte... *
+>Cluster 1939
+0	290aa, >Hugenholtzia_roseol... *
+>Cluster 1940
+0	287aa, >Draconibacterium_sp... *
+>Cluster 1941
+0	285aa, >Ignavibacteria_bact... *
+>Cluster 1942
+0	285aa, >Bacteroidota_bacter... *
+>Cluster 1943
+0	284aa, >Bacteroidota_bacter... *
+>Cluster 1944
+0	283aa, >Saprospiraceae_bact... *
+>Cluster 1945
+0	282aa, >Polyplax_serrata_2... *
+>Cluster 1946
+0	282aa, >Schistosoma_curasso... *
+>Cluster 1947
+0	281aa, >Bacteroidales_bacte... *
+>Cluster 1948
+0	280aa, >Ephemera_danica_2... *
+>Cluster 1949
+0	280aa, >Rotaria_magnacalcar... *
+>Cluster 1950
+0	280aa, >Calditrichota_bacte... *
+>Cluster 1951
+0	279aa, >Cyprinus_carpio_5... *
+>Cluster 1952
+0	277aa, >Turdus_rufiventris_... *
+>Cluster 1953
+0	277aa, >Candidatus_Aminicen... *
+>Cluster 1954
+0	274aa, >Pongo_abelii_2... *
+>Cluster 1955
+0	271aa, >Ranatra_chinensis_1... *
+>Cluster 1956
+0	270aa, >Carboxylicivirga_se... *
+>Cluster 1957
+0	268aa, >Adineta_steineri_6... *
+>Cluster 1958
+0	229aa, >Odoribacter_laneus_... at 100.00%
+1	267aa, >Odoribacter_laneus_... *
+>Cluster 1959
+0	266aa, >Trichobilharzia_reg... *
+>Cluster 1960
+0	264aa, >Prolixibacteraceae_... *
+>Cluster 1961
+0	264aa, >Blastocatellia_bact... *
+>Cluster 1962
+0	263aa, >Magallana_gigas_1... *
+>Cluster 1963
+0	263aa, >Candidatus_Aminicen... *
+>Cluster 1964
+0	262aa, >Haemaphysalis_longi... *
+>Cluster 1965
+0	260aa, >Candidatus_Acidifer... *
+>Cluster 1966
+0	258aa, >Mobula_hypostoma_1... *
+>Cluster 1967
+0	257aa, >Columba_guinea_2... *
+>Cluster 1968
+0	255aa, >Ameca_splendens_1... *
+>Cluster 1969
+0	250aa, >Malurus_melanocepha... *
+>Cluster 1970
+0	247aa, >Pollicipes_pollicip... *
+>Cluster 1971
+0	245aa, >Acanthaster_planci_... *
+>Cluster 1972
+0	244aa, >Scyliorhinus_toraza... *
+>Cluster 1973
+0	242aa, >Marinilabiliales_ba... *
+>Cluster 1974
+0	242aa, >Butyricimonas_faeci... *
+>Cluster 1975
+0	241aa, >Myotis_myotis_6... *
+>Cluster 1976
+0	239aa, >Cooperia_oncophora_... *
+>Cluster 1977
+0	238aa, >Amia_calva_3... *
+>Cluster 1978
+0	234aa, >bacterium_7... *
+>Cluster 1979
+0	234aa, >Bacteroidales_bacte... *
+>Cluster 1980
+0	232aa, >Homo_sapiens_9... *
+>Cluster 1981
+0	232aa, >Oncorhynchus_gorbus... *
+>Cluster 1982
+0	232aa, >Holotrichia_oblita_... *
+>Cluster 1983
+0	231aa, >Marinilabiliales_ba... *
+>Cluster 1984
+0	229aa, >Bulinus_truncatus_2... *
+>Cluster 1985
+0	227aa, >Ilyodon_furcidens_1... *
+>Cluster 1986
+0	224aa, >Chiloscyllium_plagi... *
+>Cluster 1987
+0	223aa, >Staurois_parvus_3... *
+>Cluster 1988
+0	223aa, >Aromia_moschata_2... *
+>Cluster 1989
+0	222aa, >Phycisphaerae_bacte... *
+>Cluster 1990
+0	221aa, >Garra_rufa_2... *
+>Cluster 1991
+0	221aa, >Candidatus_Aminicen... *
+>Cluster 1992
+0	220aa, >Diaphorina_citri_2... *
+>Cluster 1993
+0	220aa, >Flavobacteriaceae_b... *
+>Cluster 1994
+0	219aa, >Pan_troglodytes_1... *
+>Cluster 1995
+0	219aa, >Oppiella_nova_2... *
+>Cluster 1996
+0	218aa, >Corvus_brachyrhynch... *
+>Cluster 1997
+0	218aa, >Holothuria_leucospi... *
+>Cluster 1998
+0	217aa, >Candidatus_Eremioba... *
+>Cluster 1999
+0	214aa, >Chiloscyllium_punct... *
+>Cluster 2000
+0	213aa, >Scyliorhinus_toraza... *
+>Cluster 2001
+0	213aa, >Acanthoscelides_obt... *
+>Cluster 2002
+0	212aa, >Sinocyclocheilus_an... *
+>Cluster 2003
+0	212aa, >Draconibacterium_sp... *
+>Cluster 2004
+0	211aa, >Ignavibacteria_bact... *
+>Cluster 2005
+0	208aa, >Xenotaenia_resolana... *
+>Cluster 2006
+0	208aa, >Bacteroidales_bacte... *
+>Cluster 2007
+0	208aa, >Alistipes_sp._1... *
+>Cluster 2008
+0	207aa, >Corvus_brachyrhynch... *
+>Cluster 2009
+0	207aa, >bacterium_2... *
+>Cluster 2010
+0	207aa, >Bacteroidales_bacte... *
+>Cluster 2011
+0	206aa, >Notechis_scutatus_1... *
+>Cluster 2012
+0	203aa, >Araneus_ventricosus... *
+>Cluster 2013
+0	203aa, >Acyrthosiphon_pisum... *
+>Cluster 2014
+0	200aa, >Romboutsia_sp._2... *
+>Cluster 2015
+0	194aa, >Ophiophagus_hannah_... *
+>Cluster 2016
+0	193aa, >Bacteroidales_bacte... *
+>Cluster 2017
+0	189aa, >Acanthoscelides_obt... *
+1	149aa, >Acanthoscelides_obt... at 100.00%
+>Cluster 2018
+0	188aa, >Amblyomma_americanu... *
+>Cluster 2019
+0	187aa, >Butyricimonas_faeci... *
+>Cluster 2020
+0	185aa, >Lethenteron_reissne... *
+>Cluster 2021
+0	182aa, >Schistosoma_mekongi... *
+>Cluster 2022
+0	180aa, >Hemiscyllium_ocella... *
+>Cluster 2023
+0	180aa, >Schistosoma_rodhain... *
+>Cluster 2024
+0	179aa, >Cyprinus_carpio_6... *
+>Cluster 2025
+0	176aa, >Turdus_rufiventris_... *
+>Cluster 2026
+0	167aa, >Hymenochirus_boettg... *
+>Cluster 2027
+0	164aa, >Diaphorina_citri_4... *
+>Cluster 2028
+0	161aa, >Mytilus_galloprovin... *
+>Cluster 2029
+0	161aa, >Ranatra_chinensis_2... *
+>Cluster 2030
+0	160aa, >Notechis_scutatus_2... *
+>Cluster 2031
+0	160aa, >Chiloscyllium_punct... *
+>Cluster 2032
+0	158aa, >Chiloscyllium_punct... *
+>Cluster 2033
+0	156aa, >Corvus_brachyrhynch... *
+>Cluster 2034
+0	150aa, >Homalodisca_vitripe... *
+>Cluster 2035
+0	148aa, >Ophiophagus_hannah_... *
+>Cluster 2036
+0	146aa, >Pristionchus_mayeri... *
+>Cluster 2037
+0	140aa, >Limulus_polyphemus_... *
+>Cluster 2038
+0	134aa, >Pongo_abelii_3... *
+>Cluster 2039
+0	134aa, >Cyprinus_carpio_8... *
+>Cluster 2040
+0	130aa, >Bacteroidales_bacte... *
+>Cluster 2041
+0	128aa, >Poecilia_latipinna_... *
+>Cluster 2042
+0	128aa, >Aplysia_californica... *
+>Cluster 2043
+0	127aa, >Goodea_atripinnis_2... *
+>Cluster 2044
+0	127aa, >Cyanistes_caeruleus... *
+>Cluster 2045
+0	122aa, >Notechis_scutatus_4... *
+1	107aa, >Notechis_scutatus_5... at 99.07%
+>Cluster 2046
+0	119aa, >Holothuria_leucospi... *
+>Cluster 2047
+0	116aa, >Turdus_rufiventris_... *
+>Cluster 2048
+0	114aa, >Gongylonema_pulchru... *
+>Cluster 2049
+0	111aa, >Ilyodon_furcidens_3... *
+>Cluster 2050
+0	111aa, >Rhincodon_typus_1... *
+>Cluster 2051
+0	109aa, >Chiloscyllium_punct... *
+>Cluster 2052
+0	104aa, >Eleutherodactylus_c... *
+>Cluster 2053
+0	104aa, >Leptidea_sinapis_2... *
+>Cluster 2054
+0	101aa, >Chiloscyllium_punct... *
+>Cluster 2055
+0	95aa, >Carcharodon_carchar... *
+>Cluster 2056
+0	94aa, >Notothenia_coriicep... *
+>Cluster 2057
+0	94aa, >Elysia_marginata_2... *
+>Cluster 2058
+0	91aa, >Cirrhinus_mrigala_1... *
+>Cluster 2059
+0	88aa, >Pristiophorus_japon... *
+>Cluster 2060
+0	87aa, >Scyliorhinus_canicu... *
+>Cluster 2061
+0	83aa, >Sinocyclocheilus_an... *
+>Cluster 2062
+0	81aa, >Notechis_scutatus_6... *
+>Cluster 2063
+0	80aa, >Hirundo_rustica_rus... *
+>Cluster 2064
+0	76aa, >Cirrhinus_mrigala_2... *
+>Cluster 2065
+0	73aa, >Dissostichus_mawson... *
+>Cluster 2066
+0	71aa, >Homo_sapiens_11... *
+>Cluster 2067
+0	69aa, >Homo_sapiens_12... *
+>Cluster 2068
+0	63aa, >Cirrhinus_mrigala_3... *
+>Cluster 2069
+0	56aa, >Acipenser_sinensis_... *
+>Cluster 2070
+0	54aa, >Homo_sapiens_10... *

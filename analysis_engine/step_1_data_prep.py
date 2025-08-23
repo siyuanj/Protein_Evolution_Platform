@@ -5,8 +5,7 @@ import csv
 from collections import defaultdict
 import subprocess
 
-# 导入公共工具
-# 为了避免循环导入，我们将公共函数放在这个文件的顶部
+# --- [ 公共函数 ] ---
 def print_header(title):
     print("\n" + "="*80)
     print(f"--- {title} ---")
@@ -16,7 +15,6 @@ def execute_command(command, description):
     print(f"正在执行: {description}...")
     print(f"命令行: {command}")
     try:
-        # 捕获输出以备调试，但在成功时不打印
         result = subprocess.run(command, shell=True, check=True, text=True, capture_output=True)
         print(f"成功完成: {description}。")
     except subprocess.CalledProcessError as e:
@@ -25,9 +23,9 @@ def execute_command(command, description):
         print(f"错误信息:\n{e.stderr}")
         exit()
 
-# 模块 1 的函数
+# --- [ 模块 1 的函数 ] ---
 def run_cleaning(fm, config):
-    print_header("步骤 1.2: 清理与规范化原始FASTA文件")
+    print_header("步骤 1.2: 清理与规范化原始FASTA文件 (v1.1 - 修正版)")
     if not os.path.exists(fm.raw_fasta):
         print(f"错误：找不到原始输入文件 '{fm.raw_fasta}'！"); exit()
     species_counter = defaultdict(int)
@@ -45,7 +43,13 @@ def run_cleaning(fm, config):
                         seq = "".join(seq_parts).replace(" ", "")
                         match = re.search(r'\[(.*?)\]', header)
                         s_name = match.group(1).strip() if match else "Unknown_Species"
-                        safe_name = re.sub(r'[^a-zA-Z0-9_.]', '', s_name.replace(' ', '_'))
+                        
+                        # --- 【核心修正】---
+                        # 1. 先用一个更宽容的正则移除真正的非法字符，但保留空格(\s)
+                        temp_safe_name = re.sub(r'[^a-zA-Z0-9_.\s]', '', s_name)
+                        # 2. 然后，再将所有空格替换为下划线
+                        safe_name = temp_safe_name.replace(' ', '_')
+                        
                         species_counter[safe_name] += 1
                         norm_id = f"{safe_name}_{species_counter[safe_name]}"
                         fa_out.write(f">{norm_id}\n")
@@ -59,7 +63,11 @@ def run_cleaning(fm, config):
                 seq = "".join(seq_parts).replace(" ", "")
                 match = re.search(r'\[(.*?)\]', header)
                 s_name = match.group(1).strip() if match else "Unknown_Species"
-                safe_name = re.sub(r'[^a-zA-Z0-9_.]', '', s_name.replace(' ', '_'))
+                
+                # --- 【核心修正】(同样应用于最后一条序列) ---
+                temp_safe_name = re.sub(r'[^a-zA-Z0-9_.\s]', '', s_name)
+                safe_name = temp_safe_name.replace(' ', '_')
+
                 species_counter[safe_name] += 1
                 norm_id = f"{safe_name}_{species_counter[safe_name]}"
                 fa_out.write(f">{norm_id}\n")
